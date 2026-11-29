@@ -3544,6 +3544,33 @@
       ],
       "classificationStatus": "Based on official product page screenshots",
       "addedAt": "2026-11-25"
+    },
+    {
+      "id": "p161",
+      "batch": 4,
+      "developer": "Maciel Audio",
+      "name": "VxBx",
+      "listedPrice": 0,
+      "targetPrice": null,
+      "priority": "High",
+      "category": "Audio Effect",
+      "purchaseUrl": "https://www.audioloom.com/maciel-audio/vxbx",
+      "notes": "Free. Watch for future CPU/RAM optimization patches; current resource usage not independently verified. Vendor lists FL Studio 23+; compatibility with older versions not confirmed.",
+      "includes": [],
+      "description": "All-in-one vocal processor with noise suppression, compression, saturation, tonal shaping, modulation, slapback, delay and reverb.",
+      "subcategory": "Vocal Processing",
+      "tags": [
+        "Vocal Processing",
+        "Multi-FX",
+        "Compression",
+        "Saturation",
+        "Noise Suppression",
+        "Delay",
+        "Reverb",
+        "Free"
+      ],
+      "classificationStatus": "Verified from Audioloom product listing",
+      "addedAt": "2026-11-29"
     }
   ],
   "classificationPolicy": "Broad category, one primary functional subcategory, multiple searchable tags. Provisional classifications are not all official-source verified."
