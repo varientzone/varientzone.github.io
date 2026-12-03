@@ -3571,6 +3571,32 @@
       ],
       "classificationStatus": "Verified from Audioloom product listing",
       "addedAt": "2026-11-29"
+    },
+    {
+      "id": "p162",
+      "batch": 4,
+      "developer": "Sinevibes",
+      "name": "Malfunction",
+      "listedPrice": 29,
+      "targetPrice": null,
+      "priority": "Medium",
+      "category": "Audio Effect",
+      "purchaseUrl": "https://www.sinevibes.com/malfunction/",
+      "notes": "Some functional overlap with Permut8, Subvert and Cataclysm, but distinct circuit-bent filter architecture and potential for unique preset-driven sound design. Presets not independently tested.",
+      "includes": [],
+      "description": "Circuit-bent filter effect with two character modes, a multimode multistage filter, noise gate, oversampling and two stereo modulation LFOs.",
+      "subcategory": "Circuit-Bent Filter",
+      "tags": [
+        "Distortion",
+        "Circuit Bending",
+        "Filter",
+        "Glitch",
+        "Modulation",
+        "Experimental",
+        "Sound Design"
+      ],
+      "classificationStatus": "Source checked",
+      "addedAt": "2026-12-02"
     }
   ],
   "classificationPolicy": "Broad category, one primary functional subcategory, multiple searchable tags. Provisional classifications are not all official-source verified."
