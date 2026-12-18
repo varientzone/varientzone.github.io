@@ -157,8 +157,10 @@ for(const name of [all,...folders.keys()]){
 const normalize = text => text.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase();
 const expanded = new Set();
 function groupName(e){
- if(e.folder==='Consoles' && e.runtime)
-   return e.runtime.split('·').pop().trim() || e.subfolder;
+ if(e.folder==='Consoles' && e.runtime){
+   const core = e.runtime.split('·').pop().trim();
+   return [...new Set([e.subfolder,core].filter(Boolean))].join(' - ');
+ }
  return e.subfolder;
 }
 function render(){
