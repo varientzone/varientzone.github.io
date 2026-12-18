@@ -75,10 +75,10 @@ h1{font-size:clamp(30px,5vw,48px);margin:8px 0 8px}
 body{min-height:100vh}
 button,input{font:inherit;color:inherit}
 button{cursor:pointer}
-.nav button,.count{background:#1a2742;border:1px solid #314363;padding:9px 12px;border-radius:999px;font-size:13px;font-weight:700}
-.nav button:hover,.folder:hover{border-color:var(--accent)}
-.nav button[aria-pressed=true]{color:#101931;background:#a9b8ff}
-input{background:var(--panel2);border:1px solid #354568;border-radius:12px;padding:12px 14px;width:min(100%,390px);color-scheme:dark}
+#back,.count{background:#1a2742;border:1px solid #314363;padding:9px 12px;border-radius:999px;font-size:13px;font-weight:700}
+#back:hover,.folder:hover{border-color:var(--accent)}
+#back{margin-bottom:16px;color:var(--accent)}
+input[type=search]{background:var(--panel2);border:1px solid #354568;border-radius:12px;padding:12px 14px;width:min(100%,390px);color-scheme:dark}
 input::placeholder{color:var(--muted)}
 :focus-visible{outline:2px solid var(--accent2);outline-offset:3px}
 .device-head{align-items:center}
@@ -93,7 +93,7 @@ svg{width:25px;stroke:var(--accent2);fill:#48d2bb14;stroke-width:1.6}
 .wrap{padding:15px 10px 45px}
 .hero,.device{padding:18px}
 .nav{gap:7px}
-.nav button{padding:9px 10px}
+#back{padding:9px 10px}
 }
 details.branch{grid-column:1/-1;min-width:0}
 .branch summary{cursor:pointer;list-style:none;display:flex;gap:12px;align-items:center}
@@ -105,15 +105,18 @@ details.branch{grid-column:1/-1;min-width:0}
 .branch summary .value{margin:0}
 .branch summary .count{margin-left:auto}
 .branch .meta{margin:12px 0 0}
+label.game-title{display:flex;align-items:flex-start;gap:10px;cursor:pointer;margin:0;min-height:24px}
+.game-title input{flex:none;width:19px;height:19px;margin:1px 0 0;accent-color:var(--accent);cursor:pointer}
+.game-title input:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 </style></head>
 <body><main class="wrap">
 <header class="hero">
 <div class="eyebrow">AYN THOR MAX / COCOON</div>
 <h1>Games Library</h1>
 <div class="subtitle">Browse by folder or search across the library.</div>
-<nav class="nav" aria-label="Cocoon folders"></nav>
 </header>
 <section class="section device">
+<button id="back" type="button" hidden>← All folders</button>
 <div class="device-head"><h2 class="device-title">All folders</h2>
 <input type="search" aria-label="Search library" placeholder="Search titles, platforms, or runtimes"></div>
 <div class="small" role="status"></div>
@@ -150,11 +153,30 @@ function select(name){
  $('input').value = '';
  render();
 }
-for(const name of [all,...folders.keys()]){
- const button = add($('nav'),'button','',name);
- button.onclick = () => select(name);
-}
+$('#back').onclick = () => select(all);
 const normalize = text => text.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase();
+const marks = new Map();
+function gameTitle(card,e){
+ const key = 'games-library:check:' + JSON.stringify(e.id || [e.folder,e.subfolder,e.platform,e.title]);
+ const label = add(card,'label','value game-title','');
+ const box = add(label,'input','','');
+ box.type = 'checkbox';
+ box.autocomplete = 'off';
+ add(label,'span','',e.title);
+ if(!marks.has(key)){
+   let checked = false;
+   try { checked = localStorage.getItem(key)==='1'; } catch {}
+   marks.set(key,checked);
+ }
+ box.checked = marks.get(key);
+ box.onchange = () => {
+   marks.set(key,box.checked);
+   try {
+     if(box.checked) localStorage.setItem(key,'1');
+     else localStorage.removeItem(key);
+   } catch {} // Keep session marks when browser storage is disabled.
+ };
+}
 const expanded = new Set();
 function groupName(e){
  if(e.folder==='Consoles' && e.runtime){
@@ -164,12 +186,11 @@ function groupName(e){
  return e.subfolder;
 }
 function render(){
- for(const button of document.querySelectorAll('nav button'))
-   button.setAttribute('aria-pressed',String(button.textContent===active));
  const grid = $('.meta');
  grid.replaceChildren();
  const query = normalize($('input').value.trim());
  const overview = active===all && !query;
+ $('#back').hidden = overview;
  $('h2').textContent = overview ? all : active===all ? 'Search results' : active;
  const matches = entries.filter(e => (active===all || e.folder===active) &&
    normalize(Object.values(e).join(' ')).includes(query));
@@ -215,7 +236,7 @@ function render(){
    }
    const card = add(parent,'article','box','');
    if(!name && active===all) add(card,'div','label',e.folder);
-   add(card,'div','value',e.title);
+   gameTitle(card,e);
    add(card,'div','small',[e.platform,e.runtime,e.location].filter(Boolean).join(' · '));
    if(e.notes) add(card,'div','small',e.notes);
   }
