@@ -82,5 +82,173 @@
     "subfolder": "SNES",
     "platform": "Super Nintendo",
     "runtime": "RetroArch · Snes9x"
+  },
+  {
+    "title": "Street Fighter Alpha 3",
+    "folder": "Recomps",
+    "subfolder": "Arcade",
+    "platform": "Arcade",
+    "runtime": "Android · CPS-2 Recomp",
+    "notes": "16:9 preferred. Arcade reference https://mdk.cab/game/sfa3u https://github.com/tmcleroy/cps2recomp"
+  },
+  {
+    "title": "Diddy Kong Racing",
+    "folder": "Recomps",
+    "subfolder": "N64",
+    "platform": "N64",
+    "runtime": "Android · DKR-R",
+    "notes": "https://recompa.app/port/dkr-r/"
+  },
+  {
+    "title": "GoldenEye 007",
+    "folder": "Recomps",
+    "subfolder": "N64",
+    "platform": "N64",
+    "runtime": "Android · Project Midas",
+    "notes": "N64 version. https://recompa.app/port/project-midas/"
+  },
+  {
+    "title": "Yoshi’s Story",
+    "folder": "Recomps",
+    "subfolder": "N64",
+    "platform": "N64",
+    "runtime": "Android · DinoTale",
+    "notes": "https://recompa.app/port/dinotale/"
+  },
+  {
+    "title": "Need for Speed: Underground 2",
+    "folder": "Recomps",
+    "subfolder": "PC",
+    "platform": "PC",
+    "runtime": "Android · NFSU2 Recompiled",
+    "notes": "PC version. https://recompa.app/port/nfsu2-recompiled/"
+  },
+  {
+    "title": "Ori and the Blind Forest",
+    "folder": "Recomps",
+    "subfolder": "PC",
+    "platform": "PC",
+    "runtime": "Android · Ori BF Android",
+    "notes": "https://recompa.app/port/ori-bf-android/"
+  },
+  {
+    "title": "Metal Gear Solid: Integral",
+    "folder": "Recomps",
+    "subfolder": "PS1",
+    "platform": "PS1",
+    "runtime": "DroidDeck Windows · RE:INTEGRAL",
+    "notes": "English import from USA and Integral discs 1–2 (BIN/CUE). Skip VR missions and PocketStation. https://github.com/Drommedhar/mgs-reintegral"
+  },
+  {
+    "title": "Amplitude",
+    "folder": "Recomps",
+    "subfolder": "PS2",
+    "platform": "PS2",
+    "runtime": "DroidDeck Windows · Project Amp",
+    "notes": "Frodo · Original PS2 game. https://gitlab.com/ztpeditor/project-amp"
+  },
+  {
+    "title": "FreQuency Remastered",
+    "folder": "Recomps",
+    "subfolder": "PS2",
+    "platform": "PS2",
+    "runtime": "DroidDeck Linux · frequency-remaster",
+    "notes": "Compile in the Linux Mint VM. https://github.com/thesmokesession-bit/frequency-remaster"
+  },
+  {
+    "title": "Gran Turismo 3: A-Spec",
+    "folder": "Recomps",
+    "subfolder": "PS2",
+    "platform": "PS2",
+    "runtime": "Android · GT3 Revisited",
+    "notes": "https://github.com/matt-pulsipher/GT3-revisited"
+  },
+  {
+    "title": "Jimmy Neutron: Attack of the Twonkies",
+    "folder": "Recomps",
+    "subfolder": "PS2",
+    "platform": "PS2",
+    "runtime": "DroidDeck Windows · ionixRevenge",
+    "notes": "https://github.com/ionixRevenge/Jimmy-Neutron-Attack-Of-The-Twonkis-"
+  },
+  {
+    "title": "Midnight Club II",
+    "folder": "Recomps",
+    "subfolder": "PS2",
+    "platform": "PS2",
+    "runtime": "DroidDeck Windows · MC2Recomp",
+    "notes": "https://github.com/jcoker85/MC2Recomp"
+  },
+  {
+    "title": "Need for Speed: Hot Pursuit 2",
+    "folder": "Recomps",
+    "subfolder": "PS2",
+    "platform": "PS2",
+    "runtime": "DroidDeck Windows · ZloiKILLER",
+    "notes": "Black Box version. Start a new game. https://github.com/ZloiKILLER/nfshp2-port-win"
+  },
+  {
+    "title": "Valkyrie Profile 2: Silmeria",
+    "folder": "Recomps",
+    "subfolder": "PS2",
+    "platform": "PS2",
+    "runtime": "DroidDeck Windows · VP2S_Recomp",
+    "notes": "https://github.com/TheBozos/VP2S_Recomp"
+  },
+  {
+    "title": "Drakengard 3",
+    "folder": "Recomps",
+    "subfolder": "PS3",
+    "platform": "PS3",
+    "runtime": "Android · Drakengard 3 Recompiled",
+    "notes": "Use soyjxck’s Android APK. https://github.com/soyjxck/dod3-recomp"
+  },
+  {
+    "title": "Persona 4 Golden",
+    "folder": "Recomps",
+    "subfolder": "Switch",
+    "platform": "Switch",
+    "runtime": "Android · P4G Android",
+    "notes": "https://github.com/Brandon04Gonzalez/p4g-android"
+  },
+  {
+    "title": "Persona 5 Royal",
+    "folder": "Recomps",
+    "subfolder": "Switch",
+    "platform": "Switch",
+    "runtime": "Android · P5R Android",
+    "notes": "https://github.com/Brandon04Gonzalez/p5r-android"
+  },
+  {
+    "title": "Tekken Tag Tournament 2 Wii U Edition",
+    "folder": "Recomps",
+    "subfolder": "Wii U",
+    "platform": "Wii U",
+    "runtime": "Android · Golden Fist Launcher",
+    "notes": "Petexy · Build on Android from your own Wii U copy. https://github.com/Petexy/Golden-Fist-Launcher"
+  },
+  {
+    "title": "007: Nightfire",
+    "folder": "Recomps",
+    "subfolder": "Xbox",
+    "platform": "Xbox",
+    "runtime": "Android · Nightfire Remastered",
+    "notes": "https://recompa.app/port/nightfire-recomp/"
+  },
+  {
+    "title": "Aggressive Inline",
+    "folder": "Recomps",
+    "subfolder": "Xbox",
+    "platform": "Xbox",
+    "runtime": "DroidDeck Windows · Aggro Royale",
+    "notes": "https://github.com/AsukaNeo/aggro-royale"
+  },
+  {
+    "title": "Soulcalibur II",
+    "folder": "Recomps",
+    "subfolder": "Xbox",
+    "platform": "Xbox",
+    "runtime": "Android · Soulcalibur 2 Recomp",
+    "notes": "tmcleroy https://recompa.app/port/soulcalibur2-recomp/"
   }
 ]
