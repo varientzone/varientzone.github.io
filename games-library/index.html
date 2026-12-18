@@ -89,13 +89,22 @@ svg{width:25px;stroke:var(--accent2);fill:#48d2bb14;stroke-width:1.6}
 .folder .value{margin:0}
 .small{font-size:13px;color:var(--muted);line-height:1.55;margin-top:4px}
 .count{padding:4px 9px;color:#b9c7ff}
-footer{display:flex;gap:20px;padding:20px 6px;font-size:13px}
 @media(max-width:520px){
 .wrap{padding:15px 10px 45px}
 .hero,.device{padding:18px}
 .nav{gap:7px}
 .nav button{padding:9px 10px}
 }
+details.branch{grid-column:1/-1;min-width:0}
+.branch summary{cursor:pointer;list-style:none;display:flex;gap:12px;align-items:center}
+.branch summary::-webkit-details-marker{display:none}
+.branch summary::before{content:"";width:8px;height:8px;border:solid var(--accent);border-width:0 2px 2px 0;transform:rotate(-45deg);margin:0 4px}
+.branch[open] summary::before{transform:rotate(45deg)}
+.branch summary:hover{border-color:var(--accent)}
+.branch summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.branch summary .value{margin:0}
+.branch summary .count{margin-left:auto}
+.branch .meta{margin:12px 0 0}
 </style></head>
 <body><main class="wrap">
 <header class="hero">
@@ -110,7 +119,6 @@ footer{display:flex;gap:20px;padding:20px 6px;font-size:13px}
 <div class="small" role="status"></div>
 <div class="meta"></div>
 </section>
-<footer><a href="/system-usage/">System Usage</a><a href="/system-storage/">System Storage</a></footer>
 <noscript>Enable JavaScript to browse the library.</noscript>
 </main>
 <script>
@@ -147,6 +155,12 @@ for(const name of [all,...folders.keys()]){
  button.onclick = () => select(name);
 }
 const normalize = text => text.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase();
+const expanded = new Set();
+function groupName(e){
+ if(e.folder==='Consoles' && e.runtime)
+   return e.runtime.split('·').pop().trim() || e.subfolder;
+ return e.subfolder;
+}
 function render(){
  for(const button of document.querySelectorAll('nav button'))
    button.setAttribute('aria-pressed',String(button.textContent===active));
@@ -169,14 +183,40 @@ function render(){
      add(info,'span','value',name);
      add(info,'div','small',description);
      add(button,'span','count',entries.filter(e=>e.folder===name).length);
-     button.onclick = () => {select(name);$('input').focus({preventScroll:true});};
+     button.onclick = () => {select(name);};
    }
- }else for(const e of matches){
-   const card = add(grid,'article','box','');
-   add(card,'div','label',[e.folder,e.subfolder].filter(Boolean).join(' / '));
+ }else {
+  const groups = new Map();
+  for(const e of matches){
+   const name = groupName(e);
+   const key = JSON.stringify([e.folder,name]);
+   let parent = grid;
+   if(name){
+    if(!groups.has(key)){
+     const branch = add(grid,'details','branch','');
+     const header = add(branch,'summary','box','');
+     add(header,'span','value',active===all ? e.folder+' / '+name : name);
+     const badge = add(header,'span','count','');
+     const list = add(branch,'div','meta','');
+     branch.open = !!query || expanded.has(key);
+     branch.ontoggle = () => {
+      if(!query && branch.isConnected){
+       if(branch.open) expanded.add(key);
+       else expanded.delete(key);
+      }
+     };
+     groups.set(key,{list,badge,total:0});
+    }
+    const group = groups.get(key);
+    group.badge.textContent = ++group.total;
+    parent = group.list;
+   }
+   const card = add(parent,'article','box','');
+   if(!name && active===all) add(card,'div','label',e.folder);
    add(card,'div','value',e.title);
    add(card,'div','small',[e.platform,e.runtime,e.location].filter(Boolean).join(' · '));
    if(e.notes) add(card,'div','small',e.notes);
+  }
  }
 }
 $('input').oninput = render;
