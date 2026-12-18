@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>Games Library</title>
+<style>
+:root{
+  --bg:#0a0f1d;
+  --panel:#121a2b;
+  --panel2:#0f1626;
+  --border:#273451;
+  --text:#eef3ff;
+  --muted:#9faecc;
+  --accent:#7f95ff;
+  --accent2:#48d2bb;
+  --warn:#ffbf69;
+  --good:#58d29e;
+  --pink:#d58cff;
+  --blue:#6aa6ff;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:Inter,Segoe UI,system-ui,-apple-system,sans-serif;
+  color:var(--text);
+  background:
+    radial-gradient(circle at 85% 0%, #23345e 0, transparent 30%),
+    radial-gradient(circle at 0% 35%, #16334a 0, transparent 24%),
+    var(--bg);
+}
+a{color:#a9b8ff;text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1180px;margin:auto;padding:28px 18px 70px}
+.hero{
+  background:linear-gradient(135deg,#16213a,#11192b 62%,#17243a);
+  border:1px solid var(--border);
+  border-radius:24px;
+  padding:28px;
+  box-shadow:0 18px 50px #0004;
+}
+.eyebrow{font-size:12px;letter-spacing:2px;color:#9db0ff;font-weight:800}
+h1{font-size:clamp(30px,5vw,48px);margin:8px 0 8px}
+.subtitle{color:var(--muted);font-size:15px;line-height:1.6}
+.nav{
+  display:flex;flex-wrap:wrap;gap:10px;margin-top:20px
+}
+.nav a{
+  background:#1a2742;border:1px solid #314363;color:#e8eeff;
+  padding:9px 12px;border-radius:999px;font-size:13px;font-weight:700
+}
+.section{margin-top:22px}
+.device{
+  background:rgba(18,26,43,.93);
+  border:1px solid var(--border);
+  border-radius:22px;
+  padding:24px;
+  box-shadow:0 12px 34px #0002;
+}
+.device-head{
+  display:flex;align-items:flex-start;justify-content:space-between;gap:15px;flex-wrap:wrap
+}
+.device-title{margin:0;font-size:27px}
+.meta{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:12px;margin-top:18px
+}
+.meta .box{
+  background:var(--panel2);border:1px solid #26334c;border-radius:14px;padding:14px
+}
+.label{font-size:11px;letter-spacing:1.2px;text-transform:uppercase;color:#8fa2c4;font-weight:800}
+.value{font-size:15px;font-weight:700;margin-top:5px;line-height:1.4}
+body{min-height:100vh}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer}
+.nav button,.count{background:#1a2742;border:1px solid #314363;padding:9px 12px;border-radius:999px;font-size:13px;font-weight:700}
+.nav button:hover,.folder:hover{border-color:var(--accent)}
+.nav button[aria-pressed=true]{color:#101931;background:#a9b8ff}
+input{background:var(--panel2);border:1px solid #354568;border-radius:12px;padding:12px 14px;width:min(100%,390px);color-scheme:dark}
+input::placeholder{color:var(--muted)}
+:focus-visible{outline:2px solid var(--accent2);outline-offset:3px}
+.device-head{align-items:center}
+.meta{grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr))}
+.box{text-align:left;overflow-wrap:anywhere}
+.folder{display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center}
+svg{width:25px;stroke:var(--accent2);fill:#48d2bb14;stroke-width:1.6}
+.folder .value{margin:0}
+.small{font-size:13px;color:var(--muted);line-height:1.55;margin-top:4px}
+.count{padding:4px 9px;color:#b9c7ff}
+footer{display:flex;gap:20px;padding:20px 6px;font-size:13px}
+@media(max-width:520px){
+.wrap{padding:15px 10px 45px}
+.hero,.device{padding:18px}
+.nav{gap:7px}
+.nav button{padding:9px 10px}
+}
+</style></head>
+<body><main class="wrap">
+<header class="hero">
+<div class="eyebrow">AYN THOR MAX / COCOON</div>
+<h1>Games Library</h1>
+<div class="subtitle">Browse by folder or search across the library.</div>
+<nav class="nav" aria-label="Cocoon folders"></nav>
+</header>
+<section class="section device">
+<div class="device-head"><h2 class="device-title">All folders</h2>
+<input type="search" aria-label="Search library" placeholder="Search titles, platforms, or runtimes"></div>
+<div class="small" role="status"></div>
+<div class="meta"></div>
+</section>
+<footer><a href="/system-usage/">System Usage</a><a href="/system-storage/">System Storage</a></footer>
+<noscript>Enable JavaScript to browse the library.</noscript>
+</main>
+<script>
+const folders = new Map([
+ ['Consoles','Games and mods by platform'],
+ ['Pokémon','New Stories · Reimagined · Vanilla'],
+ ['Super Mario','Standard · Advanced · Expert'],
+ ['Recomps','Ports by original platform'],
+ ['Adventures','Graphical adventures and visual novels'],
+ ['Live Action','Full-motion video games'],
+ ['Streaming','PC streaming via DELOS'],
+ ['Windows','DroidDeck · BannerHub'],
+ ['Linux','DroidDeck'],
+ ['Android','Native Android games'],
+ ['Utilities','Tools and system apps']
+]);
+const $ = selector => document.querySelector(selector);
+const all = 'All folders';
+let active = all, entries = [], message = 'Loading library…';
+function add(parent,tag,style,text){
+ const element = document.createElement(tag);
+ element.className = style;
+ element.textContent = text;
+ parent.append(element);
+ return element;
+}
+function select(name){
+ active = name;
+ $('input').value = '';
+ render();
+}
+for(const name of [all,...folders.keys()]){
+ const button = add($('nav'),'button','',name);
+ button.onclick = () => select(name);
+}
+const normalize = text => text.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase();
+function render(){
+ for(const button of document.querySelectorAll('nav button'))
+   button.setAttribute('aria-pressed',String(button.textContent===active));
+ const grid = $('.meta');
+ grid.replaceChildren();
+ const query = normalize($('input').value.trim());
+ const overview = active===all && !query;
+ $('h2').textContent = overview ? all : active===all ? 'Search results' : active;
+ const matches = entries.filter(e => (active===all || e.folder===active) &&
+   normalize(Object.values(e).join(' ')).includes(query));
+ const status = $('[role=status]');
+ status.textContent = message || (overview ? folders.size+' folders · '+entries.length+' entries' :
+   matches.length ? matches.length+(matches.length===1?' entry':' entries') :
+   query ? 'No matches. Try another search.' : 'No entries in this folder yet.');
+ if(overview){
+   for(const [name,description] of folders){
+     const button = add(grid,'button','box folder','');
+     button.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6Q2 4 4 4H9L12 7H20Q22 7 22 9V18Q22 20 20 20H4Q2 20 2 18Z"/></svg>';
+     const info = add(button,'span','','');
+     add(info,'span','value',name);
+     add(info,'div','small',description);
+     add(button,'span','count',entries.filter(e=>e.folder===name).length);
+     button.onclick = () => {select(name);$('input').focus({preventScroll:true});};
+   }
+ }else for(const e of matches){
+   const card = add(grid,'article','box','');
+   add(card,'div','label',[e.folder,e.subfolder].filter(Boolean).join(' / '));
+   add(card,'div','value',e.title);
+   add(card,'div','small',[e.platform,e.runtime,e.location].filter(Boolean).join(' · '));
+   if(e.notes) add(card,'div','small',e.notes);
+ }
+}
+$('input').oninput = render;
+// library.json is an array. Each entry requires title and folder.
+// Optional strings: subfolder, platform, runtime, location, notes.
+async function load(){
+ message = 'No entries yet. Browse the folders below.';
+ if(location.protocol==='file:'){message='Local preview · Open through a web server to load library.json.';return;}
+ try{
+   const response = await fetch('./library.json',{cache:'no-cache'});
+   if(response.status===404){message='No entries yet. Folders are ready.';return;}
+   if(!response.ok) throw Error();
+   const data = await response.json();
+   if(!Array.isArray(data)||data.some(e=>!e||typeof e.title!=='string'||!e.title.trim()||!folders.has(e.folder))) throw Error();
+   entries = data;
+   message = '';
+ }catch{message='Could not load library.json. Check the file and folder names.';}
+}
+render();
+load().then(render);
+</script></body></html>
