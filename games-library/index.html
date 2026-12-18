@@ -108,6 +108,8 @@ details.branch{grid-column:1/-1;min-width:0}
 label.game-title{display:flex;align-items:flex-start;gap:10px;cursor:pointer;margin:0;min-height:24px}
 .game-title input{flex:none;width:19px;height:19px;margin:1px 0 0;accent-color:var(--accent);cursor:pointer}
 .game-title input:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.notes a{text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+.notes a:hover,.notes a:focus-visible{color:#e0e6ff}
 </style></head>
 <body><main class="wrap">
 <header class="hero">
@@ -156,6 +158,19 @@ function select(name){
 $('#back').onclick = () => select(all);
 const normalize = text => text.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase();
 const marks = new Map();
+function renderNotes(card,notes){
+ const line = add(card,'div','small notes','');
+ for(const part of notes.split(/(https?:\/\/[^\s<>"']+)/gi)){
+   if(!/^https?:\/\//i.test(part)){line.append(part);continue;}
+   const url = part.replace(/[.,;:!?]+$/,'');
+   try { new URL(url); } catch { line.append(part);continue; }
+   const link = add(line,'a','',url);
+   link.href = url;
+   link.target = '_blank';
+   link.rel = 'noopener noreferrer';
+   line.append(part.slice(url.length));
+ }
+}
 function gameTitle(card,e){
  const key = 'games-library:check:' + JSON.stringify(e.id || [e.folder,e.subfolder,e.platform,e.title]);
  const label = add(card,'label','value game-title','');
@@ -238,7 +253,7 @@ function render(){
    if(!name && active===all) add(card,'div','label',e.folder);
    gameTitle(card,e);
    add(card,'div','small',[e.platform,e.runtime,e.location].filter(Boolean).join(' · '));
-   if(e.notes) add(card,'div','small',e.notes);
+   if(e.notes) renderNotes(card,e.notes);
   }
  }
 }
