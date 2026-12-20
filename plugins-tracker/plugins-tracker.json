@@ -3644,6 +3644,31 @@
       ],
       "classificationStatus": "Source checked",
       "addedAt": "2026-12-19"
+    },
+    {
+      "id": "p165",
+      "batch": 4,
+      "developer": "Impact Soundworks",
+      "name": "Circle Drone of Doom",
+      "listedPrice": 49,
+      "targetPrice": 39,
+      "priority": "Medium",
+      "category": "Virtual Instrument",
+      "purchaseUrl": "https://impactsoundworks.com/product/circle-drone-of-doom/",
+      "notes": "Runs in the free Kontakt Player 7.10 or later. Sale price observed at $39.",
+      "includes": [],
+      "description": "Six independently tunable oscillators stack up to 48 per voice for dense drones, gritty bass and evolving textures.",
+      "subcategory": "Drone Synthesizer",
+      "tags": [
+        "Kontakt Player",
+        "Drone",
+        "Synthesizer",
+        "Bass",
+        "Sound Design",
+        "Cinematic"
+      ],
+      "classificationStatus": "Source checked",
+      "addedAt": "2026-12-19"
     }
   ],
   "classificationPolicy": "Broad category, one primary functional subcategory, multiple searchable tags. Provisional classifications are not all official-source verified."
