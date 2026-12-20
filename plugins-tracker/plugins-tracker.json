@@ -3597,6 +3597,53 @@
       ],
       "classificationStatus": "Source checked",
       "addedAt": "2026-12-02"
+    },
+    {
+      "id": "p163",
+      "batch": 4,
+      "developer": "Untitled Audio Syndicate",
+      "name": "SAWW",
+      "listedPrice": 20,
+      "targetPrice": null,
+      "priority": "Medium",
+      "category": "Virtual Instrument",
+      "purchaseUrl": "https://untitledaudiosyndicate.com/saww",
+      "notes": "Try layered chords and progressive house leads.",
+      "includes": [],
+      "description": "Polyphonic synth with four saw oscillator models, up to eight unison layers per note and Cytomic filters.",
+      "subcategory": "Sawtooth Synthesizer",
+      "tags": [
+        "Synthesizer",
+        "Unison",
+        "Bass",
+        "Leads",
+        "Pads"
+      ],
+      "classificationStatus": "Source checked",
+      "addedAt": "2026-12-19"
+    },
+    {
+      "id": "p164",
+      "batch": 4,
+      "developer": "Untitled Audio Syndicate",
+      "name": "Syndicate Filter",
+      "listedPrice": 20,
+      "targetPrice": null,
+      "priority": "Medium",
+      "category": "Audio Effect",
+      "purchaseUrl": "https://untitledaudiosyndicate.com/syndicate-filter",
+      "notes": "Try narrow resonant sweeps and automated transitions.",
+      "includes": [],
+      "description": "DJ filter with a bidirectional cutoff, adjustable passband width, resonance and up to 4x oversampling.",
+      "subcategory": "DJ Filter",
+      "tags": [
+        "Filter",
+        "DJ",
+        "Resonance",
+        "Transitions"
+      ],
+      "classificationStatus": "Source checked",
+      "addedAt": "2026-12-19"
     }
   ],
   "classificationPolicy": "Broad category, one primary functional subcategory, multiple searchable tags. Provisional classifications are not all official-source verified."
