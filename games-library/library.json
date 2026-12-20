@@ -84,6 +84,284 @@
     "runtime": "RetroArch · Snes9x"
   },
   {
+    "title": "Mega Man Zero 3",
+    "folder": "Consoles",
+    "subfolder": "GBA",
+    "platform": "Game Boy Advance",
+    "runtime": "RetroArch · mGBA"
+  },
+  {
+    "title": "Mega Man Zero 4",
+    "folder": "Consoles",
+    "subfolder": "GBA",
+    "platform": "Game Boy Advance",
+    "runtime": "RetroArch · mGBA"
+  },
+  {
+    "title": "The Sims 2",
+    "folder": "Consoles",
+    "subfolder": "GBA",
+    "platform": "Game Boy Advance",
+    "runtime": "RetroArch · mGBA"
+  },
+  {
+    "title": "Crash Bandicoot 2 – Cortex Strikes Back",
+    "folder": "Consoles",
+    "subfolder": "PS1",
+    "platform": "PlayStation",
+    "runtime": "ARMSX1"
+  },
+  {
+    "title": "Crash Bandicoot 3 – Warped",
+    "folder": "Consoles",
+    "subfolder": "PS1",
+    "platform": "PlayStation",
+    "runtime": "ARMSX1"
+  },
+  {
+    "title": "Lethal Enforcers I & II",
+    "folder": "Consoles",
+    "subfolder": "PS1",
+    "platform": "PlayStation",
+    "runtime": "ARMSX1"
+  },
+  {
+    "title": "Mega Man X4 – Undub Edition",
+    "folder": "Consoles",
+    "subfolder": "PS1",
+    "platform": "PlayStation",
+    "runtime": "ARMSX1"
+  },
+  {
+    "title": "Mega Man X5 – Enhanced",
+    "folder": "Consoles",
+    "subfolder": "PS1",
+    "platform": "PlayStation",
+    "runtime": "ARMSX1"
+  },
+  {
+    "title": "Mega Man X6 – Enhanced",
+    "folder": "Consoles",
+    "subfolder": "PS1",
+    "platform": "PlayStation",
+    "runtime": "ARMSX1"
+  },
+  {
+    "title": "Parasite Eve",
+    "folder": "Consoles",
+    "subfolder": "PS1",
+    "platform": "PlayStation",
+    "runtime": "ARMSX1"
+  },
+  {
+    "title": "Tony Hawk's Pro Skater",
+    "folder": "Consoles",
+    "subfolder": "PS1",
+    "platform": "PlayStation",
+    "runtime": "ARMSX1"
+  },
+  {
+    "title": "Tony Hawk's Pro Skater 2",
+    "folder": "Consoles",
+    "subfolder": "PS1",
+    "platform": "PlayStation",
+    "runtime": "ARMSX1"
+  },
+  {
+    "title": "Empress MEGAMIX",
+    "folder": "Consoles",
+    "subfolder": "PS2",
+    "platform": "PlayStation 2",
+    "runtime": "ARMSX2",
+    "notes": "Test vanilla beatmania IIDX 16 EMPRESS first, then the custom ELF build. Remap the keyboard for six-key gameplay and check Bluetooth input latency before adjusting timing."
+  },
+  {
+    "title": "Initial D: Special Stage",
+    "folder": "Consoles",
+    "subfolder": "PS2",
+    "platform": "PlayStation 2",
+    "runtime": "ARMSX2",
+    "notes": "English patch + 16:9 widescreen hack"
+  },
+  {
+    "title": "Jet X2O",
+    "folder": "Consoles",
+    "subfolder": "PS2",
+    "platform": "PlayStation 2",
+    "runtime": "ARMSX2"
+  },
+  {
+    "title": "Mortal Kombat: Armageddon",
+    "folder": "Consoles",
+    "subfolder": "PS2",
+    "platform": "PlayStation 2",
+    "runtime": "ARMSX2",
+    "notes": "Keep the PS2 version for emulation."
+  },
+  {
+    "title": "Ridge Racer",
+    "folder": "Consoles",
+    "subfolder": "PSP",
+    "platform": "PlayStation Portable",
+    "runtime": "RetroArch · PPSSPP",
+    "notes": "USA"
+  },
+  {
+    "title": "Ridge Racer 2",
+    "folder": "Consoles",
+    "subfolder": "PSP",
+    "platform": "PlayStation Portable",
+    "runtime": "RetroArch · PPSSPP",
+    "notes": "Europe"
+  },
+  {
+    "title": "Tekken 6",
+    "folder": "Consoles",
+    "subfolder": "PSP",
+    "platform": "PlayStation Portable",
+    "runtime": "RetroArch · PPSSPP"
+  },
+  {
+    "title": "Dead or Alive 5 Plus",
+    "folder": "Consoles",
+    "subfolder": "PS Vita",
+    "platform": "PlayStation Vita",
+    "runtime": "Vita3K+"
+  },
+  {
+    "title": "Metal Gear Solid HD Collection",
+    "folder": "Consoles",
+    "subfolder": "PS Vita",
+    "platform": "PlayStation Vita",
+    "runtime": "Vita3K+"
+  },
+  {
+    "title": "Cruis'n World – Arcade Edition",
+    "folder": "Consoles",
+    "subfolder": "N64",
+    "platform": "Nintendo 64",
+    "runtime": "RetroArch · Mupen64Plus-Next"
+  },
+  {
+    "title": "GoldenEye 007 – Compilation Pack",
+    "folder": "Consoles",
+    "subfolder": "N64",
+    "platform": "Nintendo 64",
+    "runtime": "RetroArch · Mupen64Plus-Next"
+  },
+  {
+    "title": "Legend of Banjo-Kazooie – Jiggies of Time",
+    "folder": "Consoles",
+    "subfolder": "N64",
+    "platform": "Nintendo 64",
+    "runtime": "RetroArch · Mupen64Plus-Next"
+  },
+  {
+    "title": "Mortal Kombat Trilogy – Definitive Edition",
+    "folder": "Consoles",
+    "subfolder": "N64",
+    "platform": "Nintendo 64",
+    "runtime": "RetroArch · Mupen64Plus-Next"
+  },
+  {
+    "title": "Pokémon Kart 64",
+    "folder": "Consoles",
+    "subfolder": "N64",
+    "platform": "Nintendo 64",
+    "runtime": "RetroArch · Mupen64Plus-Next"
+  },
+  {
+    "title": "Super Smash Bros. – Remix Edition",
+    "folder": "Consoles",
+    "subfolder": "N64",
+    "platform": "Nintendo 64",
+    "runtime": "RetroArch · Mupen64Plus-Next"
+  },
+  {
+    "title": "Wave Race 64 – Porpoise Built",
+    "folder": "Consoles",
+    "subfolder": "N64",
+    "platform": "Nintendo 64",
+    "runtime": "RetroArch · Mupen64Plus-Next"
+  },
+  {
+    "title": "Brawl Minus",
+    "folder": "Consoles",
+    "subfolder": "Wii",
+    "platform": "Nintendo Wii",
+    "runtime": "Dolphin Official"
+  },
+  {
+    "title": "Newer Super Mario Bros. Wii",
+    "folder": "Consoles",
+    "subfolder": "Wii",
+    "platform": "Nintendo Wii",
+    "runtime": "Dolphin Official"
+  },
+  {
+    "title": "Super Smash REX",
+    "folder": "Consoles",
+    "subfolder": "Wii",
+    "platform": "Nintendo Wii",
+    "runtime": "Dolphin Official"
+  },
+  {
+    "title": "Donkey Kong Country: Tropical Freeze",
+    "folder": "Consoles",
+    "subfolder": "Switch",
+    "platform": "Switch",
+    "runtime": "Peanuts Native"
+  },
+  {
+    "title": "Mario vs. Donkey Kong",
+    "folder": "Consoles",
+    "subfolder": "Switch",
+    "platform": "Switch",
+    "runtime": "Peanuts Native"
+  },
+  {
+    "title": "Super Mario Bros. Wonder",
+    "folder": "Consoles",
+    "subfolder": "Switch",
+    "platform": "Switch",
+    "runtime": "Peanuts Native"
+  },
+  {
+    "title": "Super Mario Odyssey",
+    "folder": "Consoles",
+    "subfolder": "Switch",
+    "platform": "Switch",
+    "runtime": "Peanuts Native"
+  },
+  {
+    "title": "Groove Coaster: Future Performers",
+    "folder": "Consoles",
+    "subfolder": "Switch",
+    "platform": "Switch",
+    "runtime": "Eden Duo"
+  },
+  {
+    "title": "New Super Mario Bros. U Deluxe",
+    "folder": "Consoles",
+    "subfolder": "Switch",
+    "platform": "Switch",
+    "runtime": "Eden Duo"
+  },
+  {
+    "title": "Super Monkey Ball Banana Mania",
+    "folder": "Consoles",
+    "subfolder": "Switch",
+    "platform": "Switch",
+    "runtime": "Eden Duo"
+  },
+  {
+    "title": "Super Monkey Ball Banana Rumble",
+    "folder": "Consoles",
+    "subfolder": "Switch",
+    "platform": "Switch",
+    "runtime": "Eden Duo"
+  },
+  {
     "title": "Street Fighter Alpha 3",
     "folder": "Recomps",
     "subfolder": "Arcade",
@@ -250,5 +528,30 @@
     "platform": "Xbox",
     "runtime": "Android · Soulcalibur 2 Recomp",
     "notes": "tmcleroy https://recompa.app/port/soulcalibur2-recomp/"
+  },
+  {
+    "title": "Pokémon Legends: Z-A",
+    "folder": "Pokémon",
+    "subfolder": "Vanilla",
+    "platform": "Switch",
+    "runtime": "Peanuts Native"
+  },
+  {
+    "title": "Spirit Hunter: Death Mark",
+    "folder": "Adventures",
+    "platform": "Switch",
+    "runtime": "Eden Duo"
+  },
+  {
+    "title": "Spirit Hunter: Death Mark II",
+    "folder": "Adventures",
+    "platform": "Switch",
+    "runtime": "Eden Duo"
+  },
+  {
+    "title": "Tales from Toyotoki",
+    "folder": "Adventures",
+    "platform": "Switch",
+    "runtime": "Eden Duo"
   }
 ]
