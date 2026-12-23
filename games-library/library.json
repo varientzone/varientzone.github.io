@@ -1659,6 +1659,16 @@
     "storeUrl": "https://store.steampowered.com/app/2106840"
   },
   {
+    "title": "OPUS: Prism Peak",
+    "folder": "Adventures",
+    "platform": "Windows",
+    "runtime": "DroidDeck Windows",
+    "store": "Steam",
+    "storeUrl": "https://store.steampowered.com/app/1947910",
+    "acquisition": "wishlist",
+    "deployment": null
+  },
+  {
     "title": "Companion of Darkness",
     "folder": "Adventures",
     "platform": "Windows",
