@@ -110,6 +110,10 @@ label.game-title{display:flex;align-items:flex-start;gap:10px;cursor:pointer;mar
 .game-title input:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 .notes a{text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
 .notes a:hover,.notes a:focus-visible{color:#e0e6ff}
+.project-links{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 2px}
+.project-links a{display:inline-flex;align-items:center;gap:6px;padding:8px 12px;border-radius:10px;border:1px solid #415683;background:#1a2742;color:#c2d1ff;font-size:14px;font-weight:600;text-decoration:none}
+.project-links a:hover,.project-links a:focus-visible{border-color:var(--accent);text-decoration:underline}
+.wishlist{grid-column:1/-1;border-color:var(--accent);text-align:left}.wishlist .heart{font-size:26px;color:var(--accent)}
 </style></head>
 <body><main class="wrap">
 <header class="hero">
@@ -120,7 +124,8 @@ label.game-title{display:flex;align-items:flex-start;gap:10px;cursor:pointer;mar
 <section class="section device">
 <button id="back" type="button" hidden>← All folders</button>
 <div class="device-head"><h2 class="device-title">All folders</h2>
-<input type="search" aria-label="Search library" placeholder="Search titles, platforms, or runtimes"></div>
+<input type="search" aria-label="Search library" placeholder="Search titles, platforms, or stores"></div>
+<select id="storeFilter" aria-label="Filter by storefront" style="padding:8px 12px;margin:8px 0;border:1px solid #415683;border-radius:10px;background:#1a2742;color:#fff;font:inherit"><option value="">All storefronts</option></select>
 <div class="small" role="status"></div>
 <div class="meta"></div>
 </section>
@@ -141,6 +146,11 @@ const folders = new Map([
  ['Utilities','Tools and system apps']
 ]);
 const $ = selector => document.querySelector(selector);
+const wishlist='Wishlist', needed='Game Files Needed';
+const views=new Map([
+ [wishlist,['wishlist','♡','Search by title or store']],
+ [needed,['game-files-needed','↓','Console games and recomp source files']]
+]);
 const all = 'All folders';
 let active = all, entries = [], message = 'Loading library…';
 function add(parent,tag,style,text){
@@ -153,6 +163,7 @@ function add(parent,tag,style,text){
 function select(name){
  active = name;
  $('input').value = '';
+ $('#storeFilter').value='';
  render();
 }
 $('#back').onclick = () => select(all);
@@ -204,16 +215,28 @@ function render(){
  const grid = $('.meta');
  grid.replaceChildren();
  const query = normalize($('input').value.trim());
- const overview = active===all && !query;
+ const store=$('#storeFilter').value;
+ const overview = active===all && !query && !store;
  $('#back').hidden = overview;
  $('h2').textContent = overview ? all : active===all ? 'Search results' : active;
- const matches = entries.filter(e => (active===all || e.folder===active) &&
+ const view=views.get(active);
+ const matches = entries.filter(e => (!store || e.store===store) && (view ? e.acquisition===view[0] : active===all || e.folder===active) &&
    normalize(Object.values(e).join(' ')).includes(query));
+ if(view) matches.sort((a,b)=>a.title.localeCompare(b.title));
  const status = $('[role=status]');
  status.textContent = message || (overview ? folders.size+' folders · '+entries.length+' entries' :
    matches.length ? matches.length+(matches.length===1?' entry':' entries') :
-   query ? 'No matches. Try another search.' : 'No entries in this folder yet.');
+   query || store ? 'No matches. Try another search.' : 'No entries in this folder yet.');
  if(overview){
+   for(const [title,[state,icon,description]] of views){
+     const shortcut=add(grid,'button','box folder wishlist','');
+     add(shortcut,'span','heart',icon);
+     const intro=add(shortcut,'span','','');
+     add(intro,'span','value',title);
+     add(intro,'div','small',description);
+     add(shortcut,'span','count',entries.filter(e=>e.acquisition===state).length);
+     shortcut.onclick=()=>select(title);
+   }
    for(const [name,description] of folders){
      const button = add(grid,'button','box folder','');
      button.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6Q2 4 4 4H9L12 7H20Q22 7 22 9V18Q22 20 20 20H4Q2 20 2 18Z"/></svg>';
@@ -226,7 +249,7 @@ function render(){
  }else {
   const groups = new Map();
   for(const e of matches){
-   const name = groupName(e);
+   const name = view ? null : groupName(e);
    const key = JSON.stringify([e.folder,name]);
    let parent = grid;
    if(name){
@@ -250,10 +273,35 @@ function render(){
     parent = group.list;
    }
    const card = add(parent,'article','box','');
-   if(!name && active===all) add(card,'div','label',e.folder);
+   if(!name && (active===all || view)) add(card,'div','label',e.folder);
    gameTitle(card,e);
+   if(e.acquisition==='game-files-needed' && active!==needed) add(card,'div','label',needed);
    add(card,'div','small',[e.platform,e.runtime,e.location].filter(Boolean).join(' · '));
-   if(e.notes) renderNotes(card,e.notes);
+   if(e.acquisition==='unconfirmed') add(card,'div','small','Acquisition unconfirmed');
+   if(e.store && !e.storeUrl) add(card,'div','small',e.store);
+   let notes=e.notes || '';
+   if(e.store && /^https:\/\//i.test(e.storeUrl||'')){
+     const row=add(card,'div','project-links','');
+     const buy=add(row,'a','',(e.store||'Store')+' ↗');
+     buy.href=e.storeUrl;
+     buy.target='_blank';
+     buy.rel='noopener noreferrer';
+     buy.setAttribute('aria-label',(e.store||'Store')+' for '+e.title);
+     notes=notes.replace(e.storeUrl,'').replace(/·\s*·/g,'·');
+   }
+   if(e.folder==='Recomps' && e.projectUrl){
+     const bar=add(card,'div','project-links','');
+     for(const [label,url] of [['Project',e.projectUrl],['Releases',e.apkSource]]){
+       if(!url || !/^https:\/\/(github|gitlab)\.com\//i.test(url) || (label==='Releases' && url===e.projectUrl)) continue;
+       const link=add(bar,'a','',label+' ↗');
+       link.href=url;
+       link.target='_blank';
+       link.rel='noopener noreferrer';
+       link.setAttribute('aria-label',label+' for '+e.title+' (opens in new tab)');
+     }
+     notes=notes.replace(e.projectUrl,'').replace(/^\s*·\s*|\s*·\s*$/g,'').trim();
+   }
+   if(notes) renderNotes(card,notes);
   }
  }
 }
@@ -270,6 +318,8 @@ async function load(){
    const data = await response.json();
    if(!Array.isArray(data)||data.some(e=>!e||typeof e.title!=='string'||!e.title.trim()||!folders.has(e.folder))) throw Error();
    entries = data;
+   for(const name of [...new Set(data.map(e=>e.store).filter(Boolean))].sort()) add($('#storeFilter'),'option','',name).value=name;
+   $('#storeFilter').onchange=render;
    message = '';
  }catch{message='Could not load library.json. Check the file and folder names.';}
 }
