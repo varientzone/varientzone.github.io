@@ -1430,6 +1430,18 @@
     "notes": "Game files ready. No local build or patch applied. Prebuilt APK includes Tyrian 2000 data. https://github.com/wlfn1116/OpenTyrian2000-Engaged/releases"
   },
   {
+    "title": "Yu-Gi-Oh! Rogue Duelist",
+    "folder": "Android",
+    "platform": "Android",
+    "runtime": "Native Android",
+    "store": "GitHub",
+    "storeUrl": "https://github.com/Thronior/ygo-rogue-duelist/releases/latest/download/YGO-Rogue-Android.apk",
+    "acquisition": "free",
+    "deployment": null,
+    "downloadPending": true,
+    "notes": "Free · APK download pending. Download game data in Settings for offline CPU duels."
+  },
+  {
     "title": "Dispatch",
     "folder": "Adventures",
     "platform": "Android",
