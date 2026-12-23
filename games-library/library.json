@@ -4,168 +4,230 @@
     "folder": "Consoles",
     "subfolder": "SNES",
     "platform": "Super Nintendo",
-    "runtime": "RetroArch · Snes9x"
+    "runtime": "RetroArch · Snes9x",
+    "acquisition": "acquired",
+    "deployment": null,
+    "notes": ".sfc ready"
   },
   {
     "title": "Donkey Kong Country – Kremling's Revenge",
     "folder": "Consoles",
     "subfolder": "SNES",
     "platform": "Super Nintendo",
-    "runtime": "RetroArch · Snes9x"
+    "runtime": "RetroArch · Snes9x",
+    "acquisition": "acquired",
+    "deployment": null,
+    "notes": ".sfc ready"
   },
   {
     "title": "Donkey Kong Country 2 – New World",
     "folder": "Consoles",
     "subfolder": "SNES",
     "platform": "Super Nintendo",
-    "runtime": "RetroArch · Snes9x"
+    "runtime": "RetroArch · Snes9x",
+    "acquisition": "acquired",
+    "deployment": null,
+    "notes": ".sfc ready"
   },
   {
     "title": "Donkey Kong Country 2 – Unhinged",
     "folder": "Consoles",
     "subfolder": "SNES",
     "platform": "Super Nintendo",
-    "runtime": "RetroArch · Snes9x"
+    "runtime": "RetroArch · Snes9x",
+    "acquisition": "acquired",
+    "deployment": null,
+    "notes": ".sfc ready"
   },
   {
     "title": "Donkey Kong Country 2 – Unveiled",
     "folder": "Consoles",
     "subfolder": "SNES",
     "platform": "Super Nintendo",
-    "runtime": "RetroArch · Snes9x"
+    "runtime": "RetroArch · Snes9x",
+    "acquisition": "acquired",
+    "deployment": null,
+    "notes": ".sfc ready"
   },
   {
     "title": "Donkey Kong Country 3 – Tag Team Trouble",
     "folder": "Consoles",
     "subfolder": "SNES",
     "platform": "Super Nintendo",
-    "runtime": "RetroArch · Snes9x"
+    "runtime": "RetroArch · Snes9x",
+    "acquisition": "acquired",
+    "deployment": null,
+    "notes": ".sfc ready"
   },
   {
     "title": "Mega Man X – Proto Edition",
     "folder": "Consoles",
     "subfolder": "SNES",
     "platform": "Super Nintendo",
-    "runtime": "RetroArch · Snes9x"
+    "runtime": "RetroArch · Snes9x",
+    "acquisition": "acquired",
+    "deployment": null,
+    "notes": ".sfc ready"
   },
   {
     "title": "Mega Man X2 – Proto Edition",
     "folder": "Consoles",
     "subfolder": "SNES",
     "platform": "Super Nintendo",
-    "runtime": "RetroArch · Snes9x"
+    "runtime": "RetroArch · Snes9x",
+    "acquisition": "acquired",
+    "deployment": null,
+    "notes": ".sfc ready"
   },
   {
     "title": "Mega Man X3 – Zero Project",
     "folder": "Consoles",
     "subfolder": "SNES",
     "platform": "Super Nintendo",
-    "runtime": "RetroArch · Snes9x"
+    "runtime": "RetroArch · Snes9x",
+    "acquisition": "acquired",
+    "deployment": null,
+    "notes": ".sfc ready"
   },
   {
     "title": "Mortal Kombat II – Super Edition",
     "folder": "Consoles",
     "subfolder": "SNES",
     "platform": "Super Nintendo",
-    "runtime": "RetroArch · Snes9x"
+    "runtime": "RetroArch · Snes9x",
+    "acquisition": "acquired",
+    "deployment": null,
+    "notes": ".sfc ready"
   },
   {
     "title": "Ranma ½ – Super Battle",
     "folder": "Consoles",
     "subfolder": "SNES",
     "platform": "Super Nintendo",
-    "runtime": "RetroArch · Snes9x"
+    "runtime": "RetroArch · Snes9x",
+    "acquisition": "acquired",
+    "deployment": null,
+    "notes": ".sfc ready"
   },
   {
     "title": "Super Junkoid",
     "folder": "Consoles",
     "subfolder": "SNES",
     "platform": "Super Nintendo",
-    "runtime": "RetroArch · Snes9x"
+    "runtime": "RetroArch · Snes9x",
+    "acquisition": "acquired",
+    "deployment": null,
+    "notes": ".sfc ready"
   },
   {
     "title": "Mega Man Zero 3",
     "folder": "Consoles",
     "subfolder": "GBA",
     "platform": "Game Boy Advance",
-    "runtime": "RetroArch · mGBA"
+    "runtime": "RetroArch · mGBA",
+    "acquisition": "acquired",
+    "deployment": null
   },
   {
     "title": "Mega Man Zero 4",
     "folder": "Consoles",
     "subfolder": "GBA",
     "platform": "Game Boy Advance",
-    "runtime": "RetroArch · mGBA"
+    "runtime": "RetroArch · mGBA",
+    "acquisition": "acquired",
+    "deployment": null
   },
   {
     "title": "The Sims 2",
     "folder": "Consoles",
     "subfolder": "GBA",
     "platform": "Game Boy Advance",
-    "runtime": "RetroArch · mGBA"
+    "runtime": "RetroArch · mGBA",
+    "acquisition": "acquired",
+    "deployment": null,
+    "pendingTransferFrom": "S8 Ultra"
   },
   {
     "title": "Crash Bandicoot 2 – Cortex Strikes Back",
     "folder": "Consoles",
     "subfolder": "PS1",
     "platform": "PlayStation",
-    "runtime": "ARMSX1"
+    "runtime": "ARMSX1",
+    "acquisition": "acquired",
+    "deployment": null
   },
   {
     "title": "Crash Bandicoot 3 – Warped",
     "folder": "Consoles",
     "subfolder": "PS1",
     "platform": "PlayStation",
-    "runtime": "ARMSX1"
+    "runtime": "ARMSX1",
+    "acquisition": "acquired",
+    "deployment": null
   },
   {
     "title": "Lethal Enforcers I & II",
     "folder": "Consoles",
     "subfolder": "PS1",
     "platform": "PlayStation",
-    "runtime": "ARMSX1"
+    "runtime": "ARMSX1",
+    "acquisition": "acquired",
+    "deployment": null,
+    "pendingTransferFrom": "S8 Ultra"
   },
   {
     "title": "Mega Man X4 – Undub Edition",
     "folder": "Consoles",
     "subfolder": "PS1",
     "platform": "PlayStation",
-    "runtime": "ARMSX1"
+    "runtime": "ARMSX1",
+    "acquisition": "acquired",
+    "deployment": null
   },
   {
     "title": "Mega Man X5 – Enhanced",
     "folder": "Consoles",
     "subfolder": "PS1",
     "platform": "PlayStation",
-    "runtime": "ARMSX1"
+    "runtime": "ARMSX1",
+    "acquisition": "acquired",
+    "deployment": null
   },
   {
     "title": "Mega Man X6 – Enhanced",
     "folder": "Consoles",
     "subfolder": "PS1",
     "platform": "PlayStation",
-    "runtime": "ARMSX1"
+    "runtime": "ARMSX1",
+    "acquisition": "acquired",
+    "deployment": null
   },
   {
     "title": "Parasite Eve",
     "folder": "Consoles",
     "subfolder": "PS1",
     "platform": "PlayStation",
-    "runtime": "ARMSX1"
+    "runtime": "ARMSX1",
+    "acquisition": "acquired",
+    "deployment": null
   },
   {
     "title": "Tony Hawk's Pro Skater",
     "folder": "Consoles",
     "subfolder": "PS1",
     "platform": "PlayStation",
-    "runtime": "ARMSX1"
+    "runtime": "ARMSX1",
+    "acquisition": "acquired",
+    "deployment": null
   },
   {
     "title": "Tony Hawk's Pro Skater 2",
     "folder": "Consoles",
     "subfolder": "PS1",
     "platform": "PlayStation",
-    "runtime": "ARMSX1"
+    "runtime": "ARMSX1",
+    "acquisition": "acquired",
+    "deployment": null
   },
   {
     "title": "Empress MEGAMIX",
@@ -173,7 +235,10 @@
     "subfolder": "PS2",
     "platform": "PlayStation 2",
     "runtime": "ARMSX2",
-    "notes": "Test vanilla beatmania IIDX 16 EMPRESS first, then the custom ELF build. Remap the keyboard for six-key gameplay and check Bluetooth input latency before adjusting timing."
+    "notes": "Test vanilla beatmania IIDX 16 EMPRESS first, then the custom ELF build. Remap the keyboard for six-key gameplay and check Bluetooth input latency before adjusting timing.",
+    "acquisition": "acquired",
+    "deployment": null,
+    "patchPending": true
   },
   {
     "title": "Initial D: Special Stage",
@@ -181,14 +246,20 @@
     "subfolder": "PS2",
     "platform": "PlayStation 2",
     "runtime": "ARMSX2",
-    "notes": "English patch + 16:9 widescreen hack"
+    "notes": "English patch + 16:9 widescreen hack",
+    "acquisition": "acquired",
+    "deployment": null,
+    "pendingTransferFrom": "S8 Ultra"
   },
   {
     "title": "Jet X2O",
     "folder": "Consoles",
     "subfolder": "PS2",
     "platform": "PlayStation 2",
-    "runtime": "ARMSX2"
+    "runtime": "ARMSX2",
+    "acquisition": "acquired",
+    "deployment": null,
+    "pendingTransferFrom": "S8 Ultra"
   },
   {
     "title": "Mortal Kombat: Armageddon",
@@ -196,7 +267,10 @@
     "subfolder": "PS2",
     "platform": "PlayStation 2",
     "runtime": "ARMSX2",
-    "notes": "Keep the PS2 version for emulation."
+    "notes": "Keep the PS2 version for emulation.",
+    "acquisition": "acquired",
+    "deployment": null,
+    "pendingTransferFrom": "S8 Ultra"
   },
   {
     "title": "Ridge Racer",
@@ -204,7 +278,9 @@
     "subfolder": "PSP",
     "platform": "PlayStation Portable",
     "runtime": "RetroArch · PPSSPP",
-    "notes": "USA"
+    "notes": "USA",
+    "acquisition": "acquired",
+    "deployment": null
   },
   {
     "title": "Ridge Racer 2",
@@ -212,154 +288,204 @@
     "subfolder": "PSP",
     "platform": "PlayStation Portable",
     "runtime": "RetroArch · PPSSPP",
-    "notes": "Europe"
+    "notes": "Europe",
+    "acquisition": "acquired",
+    "deployment": null
   },
   {
     "title": "Tekken 6",
     "folder": "Consoles",
     "subfolder": "PSP",
     "platform": "PlayStation Portable",
-    "runtime": "RetroArch · PPSSPP"
+    "runtime": "RetroArch · PPSSPP",
+    "acquisition": "acquired",
+    "deployment": null
   },
   {
     "title": "Dead or Alive 5 Plus",
     "folder": "Consoles",
     "subfolder": "PS Vita",
     "platform": "PlayStation Vita",
-    "runtime": "Vita3K+"
+    "runtime": "Vita3K+",
+    "acquisition": "game-files-needed",
+    "deployment": null
   },
   {
     "title": "Metal Gear Solid HD Collection",
     "folder": "Consoles",
     "subfolder": "PS Vita",
     "platform": "PlayStation Vita",
-    "runtime": "Vita3K+"
+    "runtime": "Vita3K+",
+    "acquisition": "game-files-needed",
+    "deployment": null
   },
   {
     "title": "Cruis'n World – Arcade Edition",
     "folder": "Consoles",
     "subfolder": "N64",
     "platform": "Nintendo 64",
-    "runtime": "RetroArch · Mupen64Plus-Next"
+    "runtime": "RetroArch · Mupen64Plus-Next",
+    "acquisition": "acquired",
+    "deployment": null
   },
   {
     "title": "GoldenEye 007 – Compilation Pack",
     "folder": "Consoles",
     "subfolder": "N64",
     "platform": "Nintendo 64",
-    "runtime": "RetroArch · Mupen64Plus-Next"
+    "runtime": "RetroArch · Mupen64Plus-Next",
+    "acquisition": "acquired",
+    "deployment": null
   },
   {
     "title": "Legend of Banjo-Kazooie – Jiggies of Time",
     "folder": "Consoles",
     "subfolder": "N64",
     "platform": "Nintendo 64",
-    "runtime": "RetroArch · Mupen64Plus-Next"
+    "runtime": "RetroArch · Mupen64Plus-Next",
+    "acquisition": "acquired",
+    "deployment": null
   },
   {
     "title": "Mortal Kombat Trilogy – Definitive Edition",
     "folder": "Consoles",
     "subfolder": "N64",
     "platform": "Nintendo 64",
-    "runtime": "RetroArch · Mupen64Plus-Next"
+    "runtime": "RetroArch · Mupen64Plus-Next",
+    "acquisition": "acquired",
+    "deployment": null
   },
   {
     "title": "Pokémon Kart 64",
     "folder": "Consoles",
     "subfolder": "N64",
     "platform": "Nintendo 64",
-    "runtime": "RetroArch · Mupen64Plus-Next"
+    "runtime": "RetroArch · Mupen64Plus-Next",
+    "acquisition": "acquired",
+    "deployment": null
   },
   {
     "title": "Super Smash Bros. – Remix Edition",
     "folder": "Consoles",
     "subfolder": "N64",
     "platform": "Nintendo 64",
-    "runtime": "RetroArch · Mupen64Plus-Next"
+    "runtime": "RetroArch · Mupen64Plus-Next",
+    "acquisition": "acquired",
+    "deployment": null
   },
   {
     "title": "Wave Race 64 – Porpoise Built",
     "folder": "Consoles",
     "subfolder": "N64",
     "platform": "Nintendo 64",
-    "runtime": "RetroArch · Mupen64Plus-Next"
+    "runtime": "RetroArch · Mupen64Plus-Next",
+    "acquisition": "acquired",
+    "deployment": null
   },
   {
     "title": "Brawl Minus",
     "folder": "Consoles",
     "subfolder": "Wii",
     "platform": "Nintendo Wii",
-    "runtime": "Dolphin Official"
+    "runtime": "Dolphin Official",
+    "acquisition": "acquired",
+    "deployment": null,
+    "patchPending": false,
+    "patched": true
   },
   {
     "title": "Newer Super Mario Bros. Wii",
     "folder": "Consoles",
     "subfolder": "Wii",
     "platform": "Nintendo Wii",
-    "runtime": "Dolphin Official"
+    "runtime": "Dolphin Official",
+    "acquisition": "acquired",
+    "deployment": null,
+    "patchPending": false,
+    "patched": true
   },
   {
     "title": "Super Smash REX",
     "folder": "Consoles",
     "subfolder": "Wii",
     "platform": "Nintendo Wii",
-    "runtime": "Dolphin Official"
+    "runtime": "Dolphin Official",
+    "acquisition": "acquired",
+    "deployment": null,
+    "patchPending": false,
+    "patched": true
   },
   {
     "title": "Donkey Kong Country: Tropical Freeze",
     "folder": "Consoles",
     "subfolder": "Switch",
     "platform": "Switch",
-    "runtime": "Peanuts Native"
+    "runtime": "Peanuts Native",
+    "acquisition": "acquired",
+    "deployment": null
   },
   {
     "title": "Mario vs. Donkey Kong",
     "folder": "Consoles",
     "subfolder": "Switch",
     "platform": "Switch",
-    "runtime": "Peanuts Native"
+    "runtime": "Peanuts Native",
+    "acquisition": "acquired",
+    "deployment": null
   },
   {
     "title": "Super Mario Bros. Wonder",
     "folder": "Consoles",
     "subfolder": "Switch",
     "platform": "Switch",
-    "runtime": "Peanuts Native"
+    "runtime": "Peanuts Native",
+    "acquisition": "acquired",
+    "deployment": null
   },
   {
     "title": "Super Mario Odyssey",
     "folder": "Consoles",
     "subfolder": "Switch",
     "platform": "Switch",
-    "runtime": "Peanuts Native"
+    "runtime": "Peanuts Native",
+    "acquisition": "acquired",
+    "deployment": null
   },
   {
     "title": "Groove Coaster: Future Performers",
     "folder": "Consoles",
     "subfolder": "Switch",
     "platform": "Switch",
-    "runtime": "Eden Duo"
+    "runtime": "Eden Duo",
+    "acquisition": "acquired",
+    "deployment": null
   },
   {
     "title": "New Super Mario Bros. U Deluxe",
     "folder": "Consoles",
     "subfolder": "Switch",
     "platform": "Switch",
-    "runtime": "Eden Duo"
+    "runtime": "Eden Duo",
+    "acquisition": "acquired",
+    "deployment": null
   },
   {
     "title": "Super Monkey Ball Banana Mania",
     "folder": "Consoles",
     "subfolder": "Switch",
     "platform": "Switch",
-    "runtime": "Eden Duo"
+    "runtime": "Eden Duo",
+    "acquisition": "acquired",
+    "deployment": null
   },
   {
     "title": "Super Monkey Ball Banana Rumble",
     "folder": "Consoles",
     "subfolder": "Switch",
     "platform": "Switch",
-    "runtime": "Eden Duo"
+    "runtime": "Eden Duo",
+    "acquisition": "acquired",
+    "deployment": null
   },
   {
     "title": "Street Fighter Alpha 3",
@@ -367,7 +493,13 @@
     "subfolder": "Arcade",
     "platform": "Arcade",
     "runtime": "Android · CPS-2 Recomp",
-    "notes": "16:9 preferred. Arcade reference https://mdk.cab/game/sfa3u https://github.com/tmcleroy/cps2recomp"
+    "notes": "16:9 preferred. Arcade reference https://mdk.cab/game/sfa3u https://github.com/tmcleroy/cps2recomp · Add ROM sets: sfa3u (USA 980904) or sfz3jr1 (Japan 980727).",
+    "acquisition": "acquired",
+    "deployment": null,
+    "workflow": "apk",
+    "apkSource": "https://github.com/tmcleroy/cps2recomp/releases",
+    "installPending": true,
+    "projectUrl": "https://github.com/tmcleroy/cps2recomp"
   },
   {
     "title": "Diddy Kong Racing",
@@ -375,7 +507,13 @@
     "subfolder": "N64",
     "platform": "N64",
     "runtime": "Android · DKR-R",
-    "notes": "https://recompa.app/port/dkr-r/"
+    "notes": "https://recompa.app/port/dkr-r/ · Browse for ROM: US v1.0 or v1.1 (.z64, .n64, .v64).",
+    "acquisition": "acquired",
+    "deployment": null,
+    "workflow": "apk",
+    "apkSource": "https://github.com/dmillerzx/DKR-R/releases",
+    "installPending": true,
+    "projectUrl": "https://github.com/dmillerzx/DKR-R"
   },
   {
     "title": "GoldenEye 007",
@@ -383,7 +521,13 @@
     "subfolder": "N64",
     "platform": "N64",
     "runtime": "Android · Project Midas",
-    "notes": "N64 version. https://recompa.app/port/project-midas/"
+    "notes": "N64 version. https://recompa.app/port/project-midas/ · Use the original US N64 game, separate from the Compilation Pack.",
+    "acquisition": "acquired",
+    "deployment": null,
+    "workflow": "apk",
+    "apkSource": "https://github.com/sergiomanzur/Project-Midas/releases",
+    "installPending": true,
+    "projectUrl": "https://github.com/sergiomanzur/Project-Midas"
   },
   {
     "title": "Yoshi’s Story",
@@ -391,15 +535,13 @@
     "subfolder": "N64",
     "platform": "N64",
     "runtime": "Android · DinoTale",
-    "notes": "https://recompa.app/port/dinotale/"
-  },
-  {
-    "title": "Need for Speed: Underground 2",
-    "folder": "Recomps",
-    "subfolder": "PC",
-    "platform": "PC",
-    "runtime": "Android · NFSU2 Recompiled",
-    "notes": "PC version. https://recompa.app/port/nfsu2-recompiled/"
+    "notes": "https://recompa.app/port/dinotale/ · Load ROM: USA (En,Ja). The app restarts once after import.",
+    "acquisition": "acquired",
+    "deployment": null,
+    "workflow": "apk",
+    "apkSource": "https://github.com/almost-drowned-rat/dinotale-Android",
+    "installPending": true,
+    "projectUrl": "https://github.com/almost-drowned-rat/dinotale-Android"
   },
   {
     "title": "Ori and the Blind Forest",
@@ -407,7 +549,14 @@
     "subfolder": "PC",
     "platform": "PC",
     "runtime": "Android · Ori BF Android",
-    "notes": "https://recompa.app/port/ori-bf-android/"
+    "notes": "https://recompa.app/port/ori-bf-android/ · Steam · Definitive Edition. Install on Beelink SER5. Copy the entire Ori DE folder containing oriDE_Data to Game Vault. Transfer via LocalSend to Thor and select Ori DE in the APK for on-device conversion.",
+    "acquisition": "wishlist",
+    "deployment": null,
+    "workflow": "apk",
+    "apkSource": "https://github.com/Deez-coder/ori-blind-forest-android-port/releases",
+    "projectUrl": "https://github.com/Deez-coder/ori-blind-forest-android-port",
+    "store": "Steam",
+    "storeUrl": "https://store.steampowered.com/app/387290"
   },
   {
     "title": "Metal Gear Solid: Integral",
@@ -415,7 +564,25 @@
     "subfolder": "PS1",
     "platform": "PS1",
     "runtime": "DroidDeck Windows · RE:INTEGRAL",
-    "notes": "English import from USA and Integral discs 1–2 (BIN/CUE). Skip VR missions and PocketStation. https://github.com/Drommedhar/mgs-reintegral"
+    "notes": "English import from USA and Integral discs 1–2 (BIN/CUE). Skip VR missions and PocketStation. https://github.com/Drommedhar/mgs-reintegral · Prepare and test on Beelink Windows 11 with Prepare.cmd. Keep both Integral BIN/CUE pairs available. Import US v1.0 text only. Back up %LOCALAPPDATA%\\RE-INTEGRAL. Thor fallback: ARMSX1.",
+    "acquisition": "acquired",
+    "deployment": null,
+    "workflow": "windows-prebuilt",
+    "preparationPending": true,
+    "projectUrl": "https://github.com/Drommedhar/mgs-reintegral"
+  },
+  {
+    "title": "Yu-Gi-Oh! Forbidden Memories Recompiled",
+    "folder": "Recomps",
+    "subfolder": "PS1",
+    "platform": "PS1",
+    "runtime": "Android · krystalgamer",
+    "notes": "https://recompa.app/port/ygo-fm-recomp/ · Install the krystalgamer ARM64 APK and select the USA PS1 .bin (SLUS-01411) on first launch.",
+    "acquisition": "acquired",
+    "deployment": null,
+    "workflow": "apk",
+    "apkSource": "https://github.com/krystalgamer/Yu-Gi-Oh-Forbidden-Memories-Recompiled/releases",
+    "projectUrl": "https://github.com/krystalgamer/Yu-Gi-Oh-Forbidden-Memories-Recompiled"
   },
   {
     "title": "Amplitude",
@@ -423,7 +590,11 @@
     "subfolder": "PS2",
     "platform": "PS2",
     "runtime": "DroidDeck Windows · Project Amp",
-    "notes": "Frodo · Original PS2 game. https://gitlab.com/ztpeditor/project-amp"
+    "notes": "Frodo · Original PS2 game. Windows prebuilt · Select USA ISO SCUS-97258.",
+    "acquisition": "acquired",
+    "deployment": null,
+    "projectUrl": "https://gitlab.com/ztpeditor/project-amp",
+    "workflow": "windows-prebuilt"
   },
   {
     "title": "FreQuency Remastered",
@@ -431,7 +602,11 @@
     "subfolder": "PS2",
     "platform": "PS2",
     "runtime": "DroidDeck Linux · frequency-remaster",
-    "notes": "Compile in the Linux Mint VM. https://github.com/thesmokesession-bit/frequency-remaster"
+    "notes": "Compile in the Linux Mint VM. Linux build required · Beelink SER5.",
+    "acquisition": "acquired",
+    "deployment": null,
+    "projectUrl": "https://github.com/thesmokesession-bit/frequency-remaster",
+    "workflow": "linux-build"
   },
   {
     "title": "Gran Turismo 3: A-Spec",
@@ -439,7 +614,12 @@
     "subfolder": "PS2",
     "platform": "PS2",
     "runtime": "Android · GT3 Revisited",
-    "notes": "https://github.com/matt-pulsipher/GT3-revisited"
+    "notes": "Android APK · Import the PS2 ISO.",
+    "acquisition": "acquired",
+    "deployment": null,
+    "projectUrl": "https://github.com/matt-pulsipher/GT3-revisited",
+    "workflow": "apk",
+    "apkSource": "https://github.com/matt-pulsipher/GT3-revisited/releases"
   },
   {
     "title": "Jimmy Neutron: Attack of the Twonkies",
@@ -447,7 +627,11 @@
     "subfolder": "PS2",
     "platform": "PS2",
     "runtime": "DroidDeck Windows · ionixRevenge",
-    "notes": "https://github.com/ionixRevenge/Jimmy-Neutron-Attack-Of-The-Twonkis-"
+    "notes": "Windows build required · Run Setup.cmd on Beelink SER5 Windows 11 and choose Copy for the ISO. Test before LocalSend transfer. Thor untested.",
+    "acquisition": "acquired",
+    "deployment": null,
+    "projectUrl": "https://github.com/ionixRevenge/Jimmy-Neutron-Attack-Of-The-Twonkis-",
+    "workflow": "windows-build"
   },
   {
     "title": "Midnight Club II",
@@ -455,7 +639,11 @@
     "subfolder": "PS2",
     "platform": "PS2",
     "runtime": "DroidDeck Windows · MC2Recomp",
-    "notes": "https://github.com/jcoker85/MC2Recomp"
+    "notes": "Windows prebuilt · Launch MC2Recomp.exe and select USA ISO SLUS-20209.",
+    "acquisition": "acquired",
+    "deployment": null,
+    "projectUrl": "https://github.com/jcoker85/MC2Recomp",
+    "workflow": "windows-prebuilt"
   },
   {
     "title": "Need for Speed: Hot Pursuit 2",
@@ -463,7 +651,11 @@
     "subfolder": "PS2",
     "platform": "PS2",
     "runtime": "DroidDeck Windows · ZloiKILLER",
-    "notes": "Black Box version. Start a new game. https://github.com/ZloiKILLER/nfshp2-port-win"
+    "notes": "Black Box version. Start a new game. Windows prebuilt · Open speed.exe and select the PS2 ISO.",
+    "acquisition": "acquired",
+    "deployment": null,
+    "projectUrl": "https://github.com/ZloiKILLER/nfshp2-port-win",
+    "workflow": "windows-prebuilt"
   },
   {
     "title": "Valkyrie Profile 2: Silmeria",
@@ -471,7 +663,11 @@
     "subfolder": "PS2",
     "platform": "PS2",
     "runtime": "DroidDeck Windows · VP2S_Recomp",
-    "notes": "https://github.com/TheBozos/VP2S_Recomp"
+    "notes": "Windows build required · Run Build VP2S.cmd on Beelink SER5 Windows 11 with USA ISO SLUS-21452. Test before LocalSend transfer. Thor untested. ARMSX2 fallback.",
+    "acquisition": "acquired",
+    "deployment": null,
+    "projectUrl": "https://github.com/TheBozos/VP2S_Recomp",
+    "workflow": "windows-build"
   },
   {
     "title": "Drakengard 3",
@@ -479,7 +675,12 @@
     "subfolder": "PS3",
     "platform": "PS3",
     "runtime": "Android · Drakengard 3 Recompiled",
-    "notes": "Use soyjxck’s Android APK. https://github.com/soyjxck/dod3-recomp"
+    "notes": "Experimental ARM64 APK · Android 12+, Vulkan 1.3. Select a folder containing the US disc (BLUS31197, folder or decrypted ISO) or US PSN package (NPUB31251), plus update 1.01. Allow space for both source and installed files.",
+    "acquisition": "game-files-needed",
+    "deployment": null,
+    "projectUrl": "https://github.com/soyjxck/dod3-recomp",
+    "workflow": "apk",
+    "apkSource": "https://github.com/soyjxck/dod3-recomp/releases"
   },
   {
     "title": "Persona 4 Golden",
@@ -487,7 +688,11 @@
     "subfolder": "Switch",
     "platform": "Switch",
     "runtime": "Android · P4G Android",
-    "notes": "https://github.com/Brandon04Gonzalez/p4g-android"
+    "notes": "Android APK · Switch NSP or XCI plus your console keys. Prepare on device. Check the exact build before setup. Original project maintenance stopped. Android setup reference (nxdevxz) https://droidports.com/games/persona-4-golden/",
+    "acquisition": "game-files-needed",
+    "deployment": null,
+    "projectUrl": "https://github.com/Brandon04Gonzalez/p4g-android",
+    "workflow": "apk"
   },
   {
     "title": "Persona 5 Royal",
@@ -495,7 +700,12 @@
     "subfolder": "Switch",
     "platform": "Switch",
     "runtime": "Android · P5R Android",
-    "notes": "https://github.com/Brandon04Gonzalez/p5r-android"
+    "notes": "Android APK · Select the Switch 1.0.0 base NSP or XCI without updates and your own prod.keys (title.keys if required). Keep the game file in place. Original project maintenance stopped.",
+    "acquisition": "game-files-needed",
+    "deployment": null,
+    "projectUrl": "https://github.com/Brandon04Gonzalez/p5r-android",
+    "workflow": "apk",
+    "apkSource": "https://github.com/Brandon04Gonzalez/p5r-android/releases"
   },
   {
     "title": "Tekken Tag Tournament 2 Wii U Edition",
@@ -503,7 +713,12 @@
     "subfolder": "Wii U",
     "platform": "Wii U",
     "runtime": "Android · Golden Fist Launcher",
-    "notes": "Petexy · Build on Android from your own Wii U copy. https://github.com/Petexy/Golden-Fist-Launcher"
+    "notes": "Golden Fist Launcher ARM64 APK · Android 13+, Vulkan. Build on device from the European Wii U .wua with update v16. Keep the archive in place for play.",
+    "acquisition": "game-files-needed",
+    "deployment": null,
+    "projectUrl": "https://github.com/Petexy/Golden-Fist-Launcher",
+    "workflow": "android-build",
+    "apkSource": "https://github.com/Petexy/Golden-Fist-Launcher/releases"
   },
   {
     "title": "007: Nightfire",
@@ -511,7 +726,12 @@
     "subfolder": "Xbox",
     "platform": "Xbox",
     "runtime": "Android · Nightfire Remastered",
-    "notes": "https://recompa.app/port/nightfire-recomp/"
+    "notes": "Android beta · Build the Android package on Beelink SER5 from the USA or European Xbox disc. Install the APK on Thor and import the ZIP. https://recompa.app/port/nightfire-recomp/",
+    "acquisition": "game-files-needed",
+    "deployment": null,
+    "projectUrl": "https://github.com/papand7/007-NightFire-Remastered",
+    "workflow": "android-build",
+    "apkSource": "https://github.com/papand7/007-NightFire-Remastered/releases"
   },
   {
     "title": "Aggressive Inline",
@@ -519,7 +739,24 @@
     "subfolder": "Xbox",
     "platform": "Xbox",
     "runtime": "DroidDeck Windows · Aggro Royale",
-    "notes": "https://github.com/AsukaNeo/aggro-royale"
+    "notes": "Build on Beelink Windows from the North American Xbox v1 ISO or default.xbe and media folder. Test in DroidDeck Windows. Optional Xbox levels from Dave Mirra Freestyle BMX 2 or BMX XXX. https://github.com/AsukaNeo/aggro-royale",
+    "acquisition": "game-files-needed",
+    "deployment": null,
+    "projectUrl": "https://github.com/AsukaNeo/aggro-royale",
+    "workflow": "windows-build"
+  },
+  {
+    "title": "Need for Speed: Underground 2",
+    "folder": "Recomps",
+    "subfolder": "Xbox",
+    "platform": "Xbox",
+    "runtime": "Android · NFSU2 Recompiled",
+    "notes": "Install the APK. Use the USA Xbox ISO or default.xbe with NFSUNDER and B3 in /storage/emulated/0/Underground2. Previous PC listing: https://recompa.app/port/nfsu2-recompiled/",
+    "acquisition": "game-files-needed",
+    "deployment": null,
+    "workflow": "apk",
+    "apkSource": "https://github.com/PotatoRecomp/Underground-2-Android/releases",
+    "projectUrl": "https://github.com/PotatoRecomp/Underground-2-Android"
   },
   {
     "title": "Soulcalibur II",
@@ -527,31 +764,1104 @@
     "subfolder": "Xbox",
     "platform": "Xbox",
     "runtime": "Android · Soulcalibur 2 Recomp",
-    "notes": "tmcleroy https://recompa.app/port/soulcalibur2-recomp/"
+    "notes": "Install the APK and import the Xbox ISO (USA preferred, Europe supported). Spawn included. Optional imports from GameCube for Link and PS2 for Heihachi. tmcleroy https://recompa.app/port/soulcalibur2-recomp/",
+    "acquisition": "game-files-needed",
+    "deployment": null,
+    "projectUrl": "https://github.com/tmcleroy/soulcalibur2-recomp",
+    "workflow": "apk",
+    "apkSource": "https://github.com/tmcleroy/soulcalibur2-recomp/releases"
+  },
+  {
+    "title": "Pokémon Alpha Sapphire",
+    "folder": "Pokémon",
+    "subfolder": "Vanilla",
+    "platform": "3DS",
+    "runtime": "PokeDaisy",
+    "acquisition": "acquired",
+    "deployment": null
+  },
+  {
+    "title": "Pokémon Heart & Soul Legends",
+    "folder": "Pokémon",
+    "subfolder": "Vanilla",
+    "platform": "DS",
+    "runtime": "PokeDaisy",
+    "acquisition": "acquired",
+    "deployment": null
   },
   {
     "title": "Pokémon Legends: Z-A",
     "folder": "Pokémon",
     "subfolder": "Vanilla",
     "platform": "Switch",
-    "runtime": "Peanuts Native"
+    "runtime": "Peanuts Native",
+    "acquisition": "acquired",
+    "deployment": null
+  },
+  {
+    "title": "Pokémon VANTA Black",
+    "folder": "Pokémon",
+    "subfolder": "Vanilla",
+    "platform": "DS",
+    "runtime": "PokeDaisy",
+    "acquisition": "acquired",
+    "deployment": null
+  },
+  {
+    "title": "Pokémon X Legacy",
+    "folder": "Pokémon",
+    "subfolder": "Vanilla",
+    "platform": "3DS",
+    "runtime": "PokeDaisy",
+    "acquisition": "acquired",
+    "deployment": null
+  },
+  {
+    "title": "Pokémon Boundless Black 2",
+    "folder": "Pokémon",
+    "subfolder": "Reimagined",
+    "platform": "DS",
+    "runtime": "PokeDaisy",
+    "acquisition": "acquired",
+    "deployment": null
+  },
+  {
+    "title": "Pokémon Hyper Emerald",
+    "folder": "Pokémon",
+    "subfolder": "Reimagined",
+    "platform": "GBA",
+    "runtime": "RetroArch · mGBA",
+    "acquisition": "acquired",
+    "deployment": null
+  },
+  {
+    "title": "Pokémon Kindred Gold",
+    "folder": "Pokémon",
+    "subfolder": "Reimagined",
+    "platform": "DS",
+    "runtime": "WatermelonDS",
+    "acquisition": "acquired",
+    "deployment": null
+  },
+  {
+    "title": "Pokémon Desolation",
+    "folder": "Pokémon",
+    "subfolder": "New Stories",
+    "platform": "RPG Maker",
+    "runtime": "Kirin",
+    "acquisition": "acquired",
+    "deployment": null
+  },
+  {
+    "title": "Pokémon Elysium – Unified",
+    "folder": "Pokémon",
+    "subfolder": "New Stories",
+    "platform": "GBA",
+    "runtime": "RetroArch · mGBA",
+    "acquisition": "upcoming",
+    "deployment": null
+  },
+  {
+    "title": "Pokémon FireRed Rocket Edition",
+    "folder": "Pokémon",
+    "subfolder": "New Stories",
+    "platform": "GBA",
+    "runtime": "RetroArch · mGBA",
+    "acquisition": "acquired",
+    "deployment": null
+  },
+  {
+    "title": "Pokémon Jessie & James",
+    "folder": "Pokémon",
+    "subfolder": "New Stories",
+    "platform": "GBA",
+    "runtime": "RetroArch · mGBA",
+    "acquisition": "acquired",
+    "deployment": null
+  },
+  {
+    "title": "Pokémon Lazarus",
+    "folder": "Pokémon",
+    "subfolder": "New Stories",
+    "platform": "GBA",
+    "runtime": "PokeDaisy",
+    "acquisition": "acquired",
+    "deployment": null
+  },
+  {
+    "title": "Pokémon Monomyth",
+    "folder": "Pokémon",
+    "subfolder": "New Stories",
+    "platform": "GBA",
+    "runtime": "PokeDaisy",
+    "acquisition": "acquired",
+    "deployment": null
+  },
+  {
+    "title": "Pokémon Odyssey",
+    "folder": "Pokémon",
+    "subfolder": "New Stories",
+    "platform": "GBA",
+    "runtime": "PokeDaisy",
+    "acquisition": "acquired",
+    "deployment": null
+  },
+  {
+    "title": "Pokémon Reborn",
+    "folder": "Pokémon",
+    "subfolder": "New Stories",
+    "platform": "RPG Maker",
+    "runtime": "Kirin",
+    "acquisition": "acquired",
+    "deployment": null
+  },
+  {
+    "title": "Pokémon Rejuvenation",
+    "folder": "Pokémon",
+    "subfolder": "New Stories",
+    "platform": "RPG Maker",
+    "runtime": "Kirin",
+    "acquisition": "acquired",
+    "deployment": null
+  },
+  {
+    "title": "Pokémon Saiph 2",
+    "folder": "Pokémon",
+    "subfolder": "New Stories",
+    "platform": "GBA",
+    "runtime": "RetroArch · mGBA",
+    "acquisition": "acquired",
+    "deployment": null
+  },
+  {
+    "title": "Pokémon Unbound",
+    "folder": "Pokémon",
+    "subfolder": "New Stories",
+    "platform": "GBA",
+    "runtime": "RetroArch · mGBA",
+    "acquisition": "acquired",
+    "deployment": null
+  },
+  {
+    "title": "Super Mariomon",
+    "folder": "Pokémon",
+    "subfolder": "New Stories",
+    "platform": "GBA",
+    "runtime": "PokeDaisy",
+    "acquisition": "acquired",
+    "deployment": null
+  },
+  {
+    "title": "A Plumber for All Seasons",
+    "folder": "Super Mario",
+    "subfolder": "Standard",
+    "platform": "SNES",
+    "runtime": "RetroArch · Snes9x",
+    "acquisition": "acquired",
+    "deployment": null
+  },
+  {
+    "title": "Bucken Berry and Ala-Gold",
+    "folder": "Super Mario",
+    "subfolder": "Standard",
+    "platform": "SNES",
+    "runtime": "RetroArch · Snes9x",
+    "acquisition": "acquired",
+    "deployment": null
+  },
+  {
+    "title": "Crash Retro Dimension",
+    "folder": "Super Mario",
+    "subfolder": "Standard",
+    "platform": "SNES",
+    "runtime": "RetroArch · Snes9x",
+    "acquisition": "acquired",
+    "deployment": null
+  },
+  {
+    "title": "Crash Retro Dimension 2",
+    "folder": "Super Mario",
+    "subfolder": "Standard",
+    "platform": "SNES",
+    "runtime": "RetroArch · Snes9x",
+    "acquisition": "acquired",
+    "deployment": null
+  },
+  {
+    "title": "Friends & Rivalry",
+    "folder": "Super Mario",
+    "subfolder": "Standard",
+    "platform": "SNES",
+    "runtime": "RetroArch · Snes9x",
+    "acquisition": "acquired",
+    "deployment": null
+  },
+  {
+    "title": "Master Chuck's Revenge",
+    "folder": "Super Mario",
+    "subfolder": "Standard",
+    "platform": "SNES",
+    "runtime": "RetroArch · Snes9x",
+    "acquisition": "acquired",
+    "deployment": null
+  },
+  {
+    "title": "Princess Rescue 3",
+    "folder": "Super Mario",
+    "subfolder": "Standard",
+    "platform": "SNES",
+    "runtime": "RetroArch · Snes9x",
+    "acquisition": "acquired",
+    "deployment": null
+  },
+  {
+    "title": "SMB – Expedition",
+    "folder": "Super Mario",
+    "subfolder": "Standard",
+    "platform": "SNES",
+    "runtime": "RetroArch · Snes9x",
+    "acquisition": "acquired",
+    "deployment": null
+  },
+  {
+    "title": "Sicari Remastered",
+    "folder": "Super Mario",
+    "subfolder": "Standard",
+    "platform": "SNES",
+    "runtime": "RetroArch · Snes9x",
+    "acquisition": "acquired",
+    "deployment": null
+  },
+  {
+    "title": "Super Mario All-Stars – Enhanced",
+    "folder": "Super Mario",
+    "subfolder": "Standard",
+    "platform": "SNES",
+    "runtime": "RetroArch · Snes9x",
+    "acquisition": "acquired",
+    "deployment": null
+  },
+  {
+    "title": "Super Mario World – Redone",
+    "folder": "Super Mario",
+    "subfolder": "Standard",
+    "platform": "SNES",
+    "runtime": "RetroArch · Snes9x",
+    "acquisition": "acquired",
+    "deployment": null
+  },
+  {
+    "title": "Super Waluigi – Revenge",
+    "folder": "Super Mario",
+    "subfolder": "Standard",
+    "platform": "SNES",
+    "runtime": "RetroArch · Snes9x",
+    "acquisition": "acquired",
+    "deployment": null
+  },
+  {
+    "title": "Toad's World 2",
+    "folder": "Super Mario",
+    "subfolder": "Standard",
+    "platform": "SNES",
+    "runtime": "RetroArch · Snes9x",
+    "acquisition": "acquired",
+    "deployment": null
+  },
+  {
+    "title": "100 Rooms of Enemies",
+    "folder": "Super Mario",
+    "subfolder": "Advanced",
+    "platform": "SNES",
+    "runtime": "RetroArch · Snes9x",
+    "acquisition": "acquired",
+    "deployment": null
+  },
+  {
+    "title": "Baby Kaizo World",
+    "folder": "Super Mario",
+    "subfolder": "Advanced",
+    "platform": "SNES",
+    "runtime": "RetroArch · Snes9x",
+    "acquisition": "acquired",
+    "deployment": null
+  },
+  {
+    "title": "For Lost Players",
+    "folder": "Super Mario",
+    "subfolder": "Advanced",
+    "platform": "SNES",
+    "runtime": "RetroArch · Snes9x",
+    "acquisition": "acquired",
+    "deployment": null
+  },
+  {
+    "title": "Janked Up Mario Party",
+    "folder": "Super Mario",
+    "subfolder": "Advanced",
+    "platform": "SNES",
+    "runtime": "RetroArch · Snes9x",
+    "acquisition": "acquired",
+    "deployment": null
+  },
+  {
+    "title": "Mario Forever",
+    "folder": "Super Mario",
+    "subfolder": "Advanced",
+    "platform": "SNES",
+    "runtime": "RetroArch · Snes9x",
+    "acquisition": "acquired",
+    "deployment": null
+  },
+  {
+    "title": "New Super Mario World 1",
+    "folder": "Super Mario",
+    "subfolder": "Advanced",
+    "platform": "SNES",
+    "runtime": "RetroArch · Snes9x",
+    "acquisition": "acquired",
+    "deployment": null
+  },
+  {
+    "title": "New Super Mario World 2",
+    "folder": "Super Mario",
+    "subfolder": "Advanced",
+    "platform": "SNES",
+    "runtime": "RetroArch · Snes9x",
+    "acquisition": "acquired",
+    "deployment": null
+  },
+  {
+    "title": "Sicari 2",
+    "folder": "Super Mario",
+    "subfolder": "Advanced",
+    "platform": "SNES",
+    "runtime": "RetroArch · Snes9x",
+    "acquisition": "acquired",
+    "deployment": null
+  },
+  {
+    "title": "Uncharted World",
+    "folder": "Super Mario",
+    "subfolder": "Advanced",
+    "platform": "SNES",
+    "runtime": "RetroArch · Snes9x",
+    "acquisition": "acquired",
+    "deployment": null
+  },
+  {
+    "title": "Kuso Ecstacy",
+    "folder": "Super Mario",
+    "subfolder": "Expert",
+    "platform": "SNES",
+    "runtime": "RetroArch · Snes9x",
+    "acquisition": "acquired",
+    "deployment": null
+  },
+  {
+    "title": "OMH – Original Mario Hack",
+    "folder": "Super Mario",
+    "subfolder": "Expert",
+    "platform": "SNES",
+    "runtime": "RetroArch · Snes9x",
+    "acquisition": "acquired",
+    "deployment": null
+  },
+  {
+    "title": "Super Mario Gaiden",
+    "folder": "Super Mario",
+    "subfolder": "Expert",
+    "platform": "SNES",
+    "runtime": "RetroArch · Snes9x",
+    "acquisition": "acquired",
+    "deployment": null
+  },
+  {
+    "title": "ANNO: Mutationem",
+    "folder": "Windows",
+    "platform": "Windows",
+    "runtime": "DroidDeck Windows",
+    "notes": "Steam · DXVK + Turnip",
+    "acquisition": "wishlist",
+    "deployment": null,
+    "store": "Steam",
+    "storeUrl": "https://store.steampowered.com/app/1368030"
+  },
+  {
+    "title": "NotITG",
+    "folder": "Windows",
+    "platform": "Windows",
+    "runtime": "DroidDeck Windows",
+    "acquisition": "acquired",
+    "deployment": null,
+    "notes": "Game files ready."
+  },
+  {
+    "title": "Paladins",
+    "folder": "Windows",
+    "platform": "Windows",
+    "runtime": "DroidDeck Windows",
+    "notes": "Tempest Launcher · Free download pending.",
+    "acquisition": "free",
+    "deployment": null,
+    "downloadPending": true
+  },
+  {
+    "title": "Project OutFox",
+    "folder": "Windows",
+    "platform": "Windows",
+    "runtime": "DroidDeck Windows",
+    "acquisition": "acquired",
+    "deployment": null,
+    "notes": "Game files ready."
+  },
+  {
+    "title": "Forgotten at Fredbear's",
+    "folder": "Windows",
+    "platform": "Windows",
+    "runtime": "DroidDeck Windows",
+    "store": "itch.io",
+    "storeUrl": "https://thejacorn.itch.io/faf",
+    "acquisition": "free",
+    "deployment": null,
+    "downloadPending": true,
+    "notes": "Free · Download pending."
+  },
+  {
+    "title": "Till Checkout Do Us Part",
+    "folder": "Windows",
+    "platform": "Windows",
+    "runtime": "DroidDeck Windows",
+    "store": "itch.io",
+    "storeUrl": "https://zealxy.itch.io/till-checkout-do-us-part",
+    "acquisition": "free",
+    "releaseStatus": "upcoming",
+    "deployment": null,
+    "notes": "Free · Download pending. Upcoming full game · Only the demo is available on itch.io. https://store.steampowered.com/app/3895310/",
+    "downloadPending": true
+  },
+  {
+    "title": "Antivirus Survivors 2003 Professional",
+    "folder": "Linux",
+    "platform": "Linux",
+    "runtime": "DroidDeck Linux",
+    "acquisition": "acquired",
+    "deployment": null
+  },
+  {
+    "title": "BioShock Infinite",
+    "folder": "Linux",
+    "platform": "Linux",
+    "runtime": "DroidDeck Linux",
+    "acquisition": "acquired",
+    "deployment": null
+  },
+  {
+    "title": "Cuphead",
+    "folder": "Linux",
+    "platform": "Linux",
+    "runtime": "DroidDeck Linux",
+    "acquisition": "acquired",
+    "deployment": null
+  },
+  {
+    "title": "GRIS",
+    "folder": "Linux",
+    "platform": "Linux",
+    "runtime": "DroidDeck Linux",
+    "acquisition": "acquired",
+    "deployment": null
+  },
+  {
+    "title": "Kotama and Academy Citadel",
+    "folder": "Linux",
+    "platform": "Linux",
+    "runtime": "DroidDeck Linux",
+    "acquisition": "acquired",
+    "deployment": null
+  },
+  {
+    "title": "Metro: Last Light Redux",
+    "folder": "Linux",
+    "platform": "Linux",
+    "runtime": "DroidDeck Linux",
+    "acquisition": "acquired",
+    "deployment": null
+  },
+  {
+    "title": "The Coma 2: Vicious Sisters",
+    "folder": "Linux",
+    "platform": "Linux",
+    "runtime": "DroidDeck Linux",
+    "notes": "GOG · https://www.gog.com/en/game/the_coma_2_vicious_sisters · Fallback: DroidDeck Windows · Wishlisted on GOG",
+    "acquisition": "wishlist",
+    "deployment": null,
+    "store": "GOG",
+    "storeUrl": "https://www.gog.com/en/game/the_coma_2_vicious_sisters"
+  },
+  {
+    "title": "The Stanley Parable: Ultra Deluxe",
+    "folder": "Linux",
+    "platform": "Linux",
+    "runtime": "DroidDeck Linux",
+    "acquisition": "acquired",
+    "deployment": null
+  },
+  {
+    "title": "Only Faces Remain",
+    "folder": "Linux",
+    "platform": "Linux",
+    "runtime": "DroidDeck Linux",
+    "store": "itch.io",
+    "storeUrl": "https://santiago-garcia.itch.io/only-faces-remain",
+    "acquisition": "free",
+    "deployment": null,
+    "downloadPending": true,
+    "notes": "Free · Download pending."
+  },
+  {
+    "title": "Alien: Isolation",
+    "folder": "Android",
+    "platform": "Android",
+    "runtime": "Native Android",
+    "acquisition": "acquired",
+    "deployment": null,
+    "notes": "Purchased on Google Play.",
+    "store": "Google Play"
+  },
+  {
+    "title": "BlazBlue Entropy Effect",
+    "folder": "Android",
+    "platform": "Android",
+    "runtime": "Native Android",
+    "acquisition": "acquired",
+    "deployment": null,
+    "notes": "Purchased on Google Play.",
+    "store": "Google Play"
+  },
+  {
+    "title": "Call of Duty: Mobile",
+    "folder": "Android",
+    "platform": "Android",
+    "runtime": "Native Android",
+    "acquisition": "acquired",
+    "deployment": null,
+    "notes": "Purchased on Google Play.",
+    "store": "Google Play"
+  },
+  {
+    "title": "CarX Drift Racing 2",
+    "folder": "Android",
+    "platform": "Android",
+    "runtime": "Native Android",
+    "acquisition": "acquired",
+    "deployment": null,
+    "notes": "Purchased on Google Play.",
+    "store": "Google Play"
+  },
+  {
+    "title": "Disney Speedstorm",
+    "folder": "Android",
+    "platform": "Android",
+    "runtime": "Native Android",
+    "acquisition": "acquired",
+    "deployment": null,
+    "notes": "Purchased on Google Play.",
+    "store": "Google Play"
+  },
+  {
+    "title": "Mech Arena",
+    "folder": "Android",
+    "platform": "Android",
+    "runtime": "Native Android",
+    "acquisition": "acquired",
+    "deployment": null,
+    "notes": "Purchased on Google Play.",
+    "store": "Google Play"
+  },
+  {
+    "title": "osu!droid",
+    "folder": "Android",
+    "platform": "Android",
+    "runtime": "Native Android",
+    "acquisition": "acquired",
+    "deployment": null,
+    "notes": "Free · Transferred from S8 Ultra."
+  },
+  {
+    "title": "Rocket League Sideswipe",
+    "folder": "Android",
+    "platform": "Android",
+    "runtime": "Native Android",
+    "acquisition": "acquired",
+    "deployment": null,
+    "notes": "Purchased on Google Play.",
+    "store": "Google Play"
+  },
+  {
+    "title": "Sea of Stars",
+    "folder": "Android",
+    "platform": "Android",
+    "runtime": "Native Android",
+    "acquisition": "wishlist",
+    "deployment": null,
+    "store": "Google Play",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.playdigious.seaofstars"
+  },
+  {
+    "title": "TECHMANIA",
+    "folder": "Android",
+    "platform": "Android",
+    "runtime": "Native Android",
+    "acquisition": "acquired",
+    "deployment": null,
+    "notes": "Free · Transferred from S8 Ultra."
+  },
+  {
+    "title": "Tyrian Engaged",
+    "folder": "Android",
+    "platform": "Android",
+    "runtime": "Native Android",
+    "acquisition": "acquired",
+    "deployment": null,
+    "workflow": "apk",
+    "apkSource": "https://github.com/wlfn1116/OpenTyrian2000-Engaged/releases",
+    "installPending": true,
+    "notes": "Game files ready. No local build or patch applied. Prebuilt APK includes Tyrian 2000 data. https://github.com/wlfn1116/OpenTyrian2000-Engaged/releases"
+  },
+  {
+    "title": "Dispatch",
+    "folder": "Adventures",
+    "platform": "Android",
+    "runtime": "Native Android",
+    "acquisition": "wishlist",
+    "deployment": null,
+    "store": "Google Play",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.adhoc.dispatch"
+  },
+  {
+    "title": "Forgotton Anne",
+    "folder": "Adventures",
+    "platform": "Android",
+    "runtime": "Native Android",
+    "acquisition": "wishlist",
+    "deployment": null,
+    "store": "Google Play",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.hitcents.forgottonanne"
   },
   {
     "title": "Spirit Hunter: Death Mark",
     "folder": "Adventures",
     "platform": "Switch",
-    "runtime": "Eden Duo"
+    "runtime": "Eden Duo",
+    "acquisition": "acquired",
+    "deployment": null
   },
   {
     "title": "Spirit Hunter: Death Mark II",
     "folder": "Adventures",
     "platform": "Switch",
-    "runtime": "Eden Duo"
+    "runtime": "Eden Duo",
+    "acquisition": "acquired",
+    "deployment": null
   },
   {
     "title": "Tales from Toyotoki",
     "folder": "Adventures",
     "platform": "Switch",
-    "runtime": "Eden Duo"
+    "runtime": "Eden Duo",
+    "acquisition": "acquired",
+    "deployment": null
+  },
+  {
+    "title": "An English Haunting",
+    "folder": "Adventures",
+    "platform": "PC",
+    "runtime": "ScummVM",
+    "acquisition": "wishlist",
+    "deployment": null,
+    "store": "Steam",
+    "storeUrl": "https://store.steampowered.com/app/2474030"
+  },
+  {
+    "title": "If On A Winter's Night, Four Travelers",
+    "folder": "Adventures",
+    "platform": "PC",
+    "runtime": "ScummVM",
+    "acquisition": "wishlist",
+    "deployment": null,
+    "store": "Steam",
+    "storeUrl": "https://store.steampowered.com/app/1603980"
+  },
+  {
+    "title": "Nightmare Frames",
+    "folder": "Adventures",
+    "platform": "PC",
+    "runtime": "ScummVM",
+    "acquisition": "wishlist",
+    "deployment": null,
+    "store": "Steam",
+    "storeUrl": "https://store.steampowered.com/app/1650590"
+  },
+  {
+    "title": "Old Skies",
+    "folder": "Adventures",
+    "platform": "PC",
+    "runtime": "ScummVM",
+    "acquisition": "wishlist",
+    "deployment": null,
+    "store": "GOG",
+    "storeUrl": "https://www.gog.com/en/game/old_skies"
+  },
+  {
+    "title": "Technobabylon",
+    "folder": "Adventures",
+    "platform": "PC",
+    "runtime": "ScummVM",
+    "acquisition": "acquired",
+    "deployment": null,
+    "notes": "Linux game files ready."
+  },
+  {
+    "title": "The Excavation of Hob's Barrow",
+    "folder": "Adventures",
+    "platform": "PC",
+    "runtime": "ScummVM",
+    "acquisition": "wishlist",
+    "deployment": null,
+    "store": "Steam",
+    "storeUrl": "https://store.steampowered.com/app/1182310"
+  },
+  {
+    "title": "Unavowed",
+    "folder": "Adventures",
+    "platform": "PC",
+    "runtime": "ScummVM",
+    "acquisition": "acquired",
+    "deployment": null,
+    "notes": "Linux game files ready."
+  },
+  {
+    "title": "Whispers of a Machine",
+    "folder": "Adventures",
+    "platform": "PC",
+    "runtime": "ScummVM",
+    "acquisition": "wishlist",
+    "deployment": null,
+    "store": "Google Play",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.rawfury.woam"
+  },
+  {
+    "title": "Goodbye Eternity",
+    "folder": "Adventures",
+    "platform": "Linux",
+    "runtime": "DroidDeck Linux",
+    "acquisition": "acquired",
+    "deployment": null
+  },
+  {
+    "title": "Kathy Rain 2: Soothsayer",
+    "folder": "Adventures",
+    "platform": "Linux",
+    "runtime": "DroidDeck Linux",
+    "acquisition": "acquired",
+    "deployment": null
+  },
+  {
+    "title": "The Mildew Children",
+    "folder": "Adventures",
+    "platform": "Linux",
+    "runtime": "DroidDeck Linux",
+    "acquisition": "acquired",
+    "deployment": null
+  },
+  {
+    "title": "The Roottrees Are Dead",
+    "folder": "Adventures",
+    "platform": "Linux",
+    "runtime": "DroidDeck Linux",
+    "acquisition": "acquired",
+    "deployment": null
+  },
+  {
+    "title": "Tormentum II",
+    "folder": "Adventures",
+    "platform": "Linux",
+    "runtime": "DroidDeck Linux",
+    "acquisition": "acquired",
+    "deployment": null,
+    "store": "Steam",
+    "storeUrl": "https://store.steampowered.com/app/931060/"
+  },
+  {
+    "title": "Until Then",
+    "folder": "Adventures",
+    "platform": "Linux",
+    "runtime": "DroidDeck Linux",
+    "acquisition": "acquired",
+    "deployment": null
+  },
+  {
+    "title": "PARANORMASIGHT: The Seven Mysteries of Honjo",
+    "folder": "Adventures",
+    "platform": "Android",
+    "runtime": "Native Android",
+    "acquisition": "wishlist",
+    "deployment": null,
+    "store": "Steam",
+    "storeUrl": "https://store.steampowered.com/app/2106840"
+  },
+  {
+    "title": "Companion of Darkness",
+    "folder": "Adventures",
+    "platform": "Windows",
+    "runtime": "DroidDeck Windows",
+    "store": "itch.io",
+    "storeUrl": "https://berkili4.itch.io/companion-of-darkness",
+    "acquisition": "free",
+    "deployment": null,
+    "downloadPending": true,
+    "notes": "Free · Download pending. Use the Windows build for desktop assets."
+  },
+  {
+    "title": "Re:RUDY",
+    "folder": "Adventures",
+    "platform": "Windows",
+    "runtime": "DroidDeck Windows",
+    "store": "itch.io",
+    "storeUrl": "https://prvrt-ekko.itch.io/rerudy",
+    "acquisition": "free",
+    "deployment": null,
+    "downloadPending": true,
+    "notes": "Free · Download pending. Use the Windows build for desktop assets."
+  },
+  {
+    "title": "Midnight Train",
+    "folder": "Adventures",
+    "platform": "Windows",
+    "runtime": "DroidDeck Windows",
+    "store": "itch.io",
+    "storeUrl": "https://lydiabluebell.itch.io/midnight-train",
+    "acquisition": "free",
+    "deployment": null,
+    "downloadPending": true,
+    "notes": "Free · Download pending."
+  },
+  {
+    "title": "Aria's Story",
+    "folder": "Adventures",
+    "platform": "Windows",
+    "runtime": "DroidDeck Windows",
+    "store": "itch.io",
+    "storeUrl": "https://lydiabluebell.itch.io/arias-story",
+    "acquisition": "free",
+    "deployment": null,
+    "downloadPending": true,
+    "notes": "Free · Download pending."
+  },
+  {
+    "title": "Clown Squad",
+    "folder": "Adventures",
+    "platform": "Windows",
+    "runtime": "DroidDeck Windows",
+    "store": "itch.io",
+    "storeUrl": "https://noglory.itch.io/clown-squad",
+    "acquisition": "free",
+    "deployment": null,
+    "downloadPending": true,
+    "notes": "Free · Download pending. Use the Windows build for desktop assets."
+  },
+  {
+    "title": "Eternum",
+    "folder": "Adventures",
+    "platform": "Android",
+    "runtime": "Native Android",
+    "store": "itch.io",
+    "storeUrl": "https://caribdis.itch.io/eternum",
+    "acquisition": "free",
+    "deployment": null,
+    "downloadPending": true,
+    "notes": "Free · Download pending. Use the full-resolution Android build."
+  },
+  {
+    "title": "AKIBA LOST",
+    "folder": "Live Action",
+    "platform": "Windows",
+    "runtime": "DroidDeck Windows",
+    "acquisition": "wishlist",
+    "deployment": null,
+    "store": "Steam",
+    "storeUrl": "https://store.steampowered.com/app/4131220/",
+    "releaseStatus": "released"
+  },
+  {
+    "title": "Blood Money: Lethal Eden",
+    "folder": "Live Action",
+    "platform": "Windows",
+    "runtime": "DroidDeck Windows",
+    "acquisition": "wishlist",
+    "deployment": null,
+    "store": "Steam",
+    "storeUrl": "https://store.steampowered.com/app/3850560/",
+    "releaseStatus": "released"
+  },
+  {
+    "title": "Breakout 13",
+    "folder": "Live Action",
+    "platform": "Windows",
+    "runtime": "DroidDeck Windows",
+    "acquisition": "wishlist",
+    "deployment": null,
+    "store": "Steam",
+    "storeUrl": "https://store.steampowered.com/app/2095300/",
+    "releaseStatus": "released"
+  },
+  {
+    "title": "Cellveillance",
+    "folder": "Live Action",
+    "platform": "Windows",
+    "runtime": "DroidDeck Windows",
+    "acquisition": "wishlist",
+    "deployment": null,
+    "store": "Steam",
+    "storeUrl": "https://store.steampowered.com/app/3218580/",
+    "releaseStatus": "released"
+  },
+  {
+    "title": "Evil School",
+    "folder": "Live Action",
+    "platform": "Windows",
+    "runtime": "DroidDeck Windows",
+    "acquisition": "wishlist",
+    "deployment": null,
+    "store": "Steam",
+    "storeUrl": "https://store.steampowered.com/app/3818020/",
+    "releaseStatus": "released"
+  },
+  {
+    "title": "Game of Fate",
+    "folder": "Live Action",
+    "platform": "Windows",
+    "runtime": "DroidDeck Windows",
+    "acquisition": "wishlist",
+    "deployment": null,
+    "store": "Steam",
+    "storeUrl": "https://store.steampowered.com/app/2963550/",
+    "releaseStatus": "released"
+  },
+  {
+    "title": "Game of Fate 2",
+    "folder": "Live Action",
+    "platform": "Windows",
+    "runtime": "DroidDeck Windows",
+    "acquisition": "wishlist",
+    "deployment": null,
+    "store": "Steam",
+    "storeUrl": "https://store.steampowered.com/app/3218600/",
+    "releaseStatus": "released"
+  },
+  {
+    "title": "High School Blood",
+    "folder": "Live Action",
+    "platform": "Windows",
+    "runtime": "DroidDeck Windows",
+    "acquisition": "wishlist",
+    "deployment": null,
+    "store": "Steam",
+    "storeUrl": "https://store.steampowered.com/app/4511150/",
+    "releaseStatus": "upcoming",
+    "notes": "Upcoming · Steam release date TBA. Demo available."
+  },
+  {
+    "title": "Knowledge, or know Lady",
+    "folder": "Live Action",
+    "platform": "Windows",
+    "runtime": "DroidDeck Windows",
+    "acquisition": "wishlist",
+    "deployment": null,
+    "store": "Steam",
+    "storeUrl": "https://store.steampowered.com/app/2786680/",
+    "releaseStatus": "released"
+  },
+  {
+    "title": "Such a Guy",
+    "folder": "Live Action",
+    "platform": "Windows",
+    "runtime": "DroidDeck Windows",
+    "acquisition": "wishlist",
+    "deployment": null,
+    "store": "Steam",
+    "storeUrl": "https://store.steampowered.com/app/3687630/",
+    "releaseStatus": "released"
+  },
+  {
+    "title": "What the K-Drama?!",
+    "folder": "Live Action",
+    "platform": "Windows",
+    "runtime": "DroidDeck Windows",
+    "acquisition": "wishlist",
+    "deployment": null,
+    "store": "Steam",
+    "storeUrl": "https://store.steampowered.com/app/5165990/",
+    "releaseStatus": "upcoming",
+    "notes": "Upcoming · Planned Steam release in March 2027."
+  },
+  {
+    "title": "Death Come True",
+    "folder": "Live Action",
+    "platform": "Android",
+    "runtime": "Native Android",
+    "acquisition": "wishlist",
+    "deployment": null,
+    "store": "Google Play",
+    "storeUrl": "https://play.google.com/store/apps/details?id=jp.co.izanagigames.deathcometrue",
+    "releaseStatus": "released",
+    "fallbackRuntime": "DroidDeck Windows",
+    "fallbackUrl": "https://store.steampowered.com/app/1321070/",
+    "notes": "Fallback · DroidDeck Windows via Steam https://store.steampowered.com/app/1321070/"
+  },
+  {
+    "title": "Five Hearts Under One Roof",
+    "folder": "Live Action",
+    "platform": "Android",
+    "runtime": "Native Android",
+    "acquisition": "wishlist",
+    "deployment": null,
+    "store": "Google Play",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.storytaco.pc01mclient",
+    "releaseStatus": "released",
+    "fallbackRuntime": "DroidDeck Windows",
+    "fallbackUrl": "https://store.steampowered.com/app/3021100/",
+    "notes": "Wishlist for full story and ad removal. Check Android bundle before purchase. Fallback · DroidDeck Windows via Steam https://store.steampowered.com/app/3021100/"
+  },
+  {
+    "title": "Five Hearts Under One Roof 2",
+    "folder": "Live Action",
+    "platform": "Android",
+    "runtime": "Native Android",
+    "acquisition": "wishlist",
+    "deployment": null,
+    "store": "Google Play",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.storytaco.pc04mclient",
+    "releaseStatus": "released",
+    "fallbackRuntime": "DroidDeck Windows",
+    "fallbackUrl": "https://store.steampowered.com/app/3731020/",
+    "notes": "Wishlist for full story and ad removal. Check Android bundle before purchase. Fallback · DroidDeck Windows via Steam https://store.steampowered.com/app/3731020/"
+  },
+  {
+    "title": "Blue Heat",
+    "folder": "Live Action",
+    "platform": "DOS",
+    "runtime": "RetroArch · DOSBox Pure",
+    "acquisition": "acquired",
+    "deployment": null
+  },
+  {
+    "title": "Dark Seed II",
+    "folder": "Live Action",
+    "platform": "DOS",
+    "runtime": "RetroArch · DOSBox Pure",
+    "acquisition": "acquired",
+    "deployment": null
   }
 ]
