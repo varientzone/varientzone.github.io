@@ -420,7 +420,7 @@
     "folder": "Consoles",
     "subfolder": "Switch",
     "platform": "Switch",
-    "runtime": "Peanuts Native",
+    "runtime": "3decker-NX",
     "acquisition": "acquired",
     "deployment": null
   },
@@ -429,7 +429,7 @@
     "folder": "Consoles",
     "subfolder": "Switch",
     "platform": "Switch",
-    "runtime": "Peanuts Native",
+    "runtime": "3decker-NX",
     "acquisition": "acquired",
     "deployment": null
   },
@@ -438,7 +438,7 @@
     "folder": "Consoles",
     "subfolder": "Switch",
     "platform": "Switch",
-    "runtime": "Peanuts Native",
+    "runtime": "3decker-NX",
     "acquisition": "acquired",
     "deployment": null
   },
@@ -447,7 +447,7 @@
     "folder": "Consoles",
     "subfolder": "Switch",
     "platform": "Switch",
-    "runtime": "Peanuts Native",
+    "runtime": "3decker-NX",
     "acquisition": "acquired",
     "deployment": null
   },
@@ -794,7 +794,7 @@
     "folder": "Pokémon",
     "subfolder": "Vanilla",
     "platform": "Switch",
-    "runtime": "Peanuts Native",
+    "runtime": "3decker-NX",
     "acquisition": "acquired",
     "deployment": null
   },
