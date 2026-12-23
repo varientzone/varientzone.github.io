@@ -1177,6 +1177,16 @@
     "deployment": null
   },
   {
+    "title": "Muse Dash",
+    "folder": "Windows",
+    "platform": "Windows",
+    "runtime": "DroidDeck Windows",
+    "acquisition": "wishlist",
+    "deployment": null,
+    "store": "Steam",
+    "storeUrl": "https://store.steampowered.com/app/774171"
+  },
+  {
     "title": "ANNO: Mutationem",
     "folder": "Windows",
     "platform": "Windows",
