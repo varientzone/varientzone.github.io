@@ -474,7 +474,7 @@
     "folder": "Consoles",
     "subfolder": "Switch",
     "platform": "Switch",
-    "runtime": "Eden Duo",
+    "runtime": "3decker-NX",
     "acquisition": "acquired",
     "deployment": null
   },
@@ -492,7 +492,7 @@
     "folder": "Consoles",
     "subfolder": "Switch",
     "platform": "Switch",
-    "runtime": "Eden Duo",
+    "runtime": "3decker-NX",
     "acquisition": "acquired",
     "deployment": null
   },
@@ -1528,6 +1528,14 @@
   },
   {
     "title": "Spirit Hunter: Death Mark",
+    "folder": "Adventures",
+    "platform": "Switch",
+    "runtime": "Eden Duo",
+    "acquisition": "acquired",
+    "deployment": null
+  },
+  {
+    "title": "Spirit Hunter: NG",
     "folder": "Adventures",
     "platform": "Switch",
     "runtime": "Eden Duo",
