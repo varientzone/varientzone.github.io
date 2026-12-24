@@ -1186,6 +1186,36 @@
     "deployment": null
   },
   {
+    "title": "Bubsy 4D",
+    "folder": "Windows",
+    "platform": "Windows",
+    "runtime": "DroidDeck Windows",
+    "acquisition": "wishlist",
+    "deployment": null,
+    "store": "GOG",
+    "storeUrl": "https://www.gog.com/en/game/bubsy_4d"
+  },
+  {
+    "title": "South Park: The Stick of Truth",
+    "folder": "Windows",
+    "platform": "Windows",
+    "runtime": "DroidDeck Windows",
+    "acquisition": "wishlist",
+    "deployment": null,
+    "store": "Steam",
+    "storeUrl": "https://store.steampowered.com/app/213670"
+  },
+  {
+    "title": "South Park: The Fractured But Whole",
+    "folder": "Windows",
+    "platform": "Windows",
+    "runtime": "DroidDeck Windows",
+    "acquisition": "wishlist",
+    "deployment": null,
+    "store": "Steam",
+    "storeUrl": "https://store.steampowered.com/app/488790"
+  },
+  {
     "title": "Muse Dash",
     "folder": "Windows",
     "platform": "Windows",
