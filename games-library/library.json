@@ -1349,6 +1349,16 @@
     "storeUrl": "https://www.gog.com/en/game/the_coma_2_vicious_sisters"
   },
   {
+    "title": "The Incident at Galley House",
+    "folder": "Linux",
+    "platform": "Linux",
+    "runtime": "DroidDeck Linux",
+    "acquisition": "acquired",
+    "deployment": null,
+    "store": "Steam",
+    "storeUrl": "https://store.steampowered.com/app/3641000/"
+  },
+  {
     "title": "The Stanley Parable: Ultra Deluxe",
     "folder": "Linux",
     "platform": "Linux",
