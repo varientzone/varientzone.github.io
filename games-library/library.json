@@ -273,6 +273,26 @@
     "pendingTransferFrom": "S8 Ultra"
   },
   {
+    "title": "Rule of Rose",
+    "folder": "Consoles",
+    "subfolder": "PS2",
+    "platform": "PlayStation 2",
+    "runtime": "ARMSX2",
+    "notes": "USA · SLUS-21448 · Optional HD Somber Edition texture pack. Test compatibility with ARMSX2.",
+    "acquisition": "game-files-needed",
+    "deployment": null
+  },
+  {
+    "title": "Theme Park Roller Coaster",
+    "folder": "Consoles",
+    "subfolder": "PS2",
+    "platform": "PlayStation 2",
+    "runtime": "ARMSX2",
+    "notes": "USA · SLUS-20099 · BIN/CUE. Check for a bundled widescreen patch before enabling 16:9.",
+    "acquisition": "game-files-needed",
+    "deployment": null
+  },
+  {
     "title": "Ridge Racer",
     "folder": "Consoles",
     "subfolder": "PSP",
