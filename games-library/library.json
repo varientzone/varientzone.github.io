@@ -278,7 +278,7 @@
     "subfolder": "PS2",
     "platform": "PlayStation 2",
     "runtime": "ARMSX2",
-    "notes": "USA · SLUS-21448 · Optional HD Somber Edition texture pack. Test compatibility with ARMSX2.",
+    "notes": "USA · SLUS-21448 · Optional HD Somber Edition texture pack. Test compatibility with ARMSX2. Download: https://is.gd/ruleofrose",
     "acquisition": "game-files-needed",
     "deployment": null
   },
@@ -288,7 +288,7 @@
     "subfolder": "PS2",
     "platform": "PlayStation 2",
     "runtime": "ARMSX2",
-    "notes": "USA · SLUS-20099 · BIN/CUE. Check for a bundled widescreen patch before enabling 16:9.",
+    "notes": "USA · SLUS-20099 · BIN/CUE. Check for a bundled widescreen patch before enabling 16:9. Download: https://is.gd/themeparkrc",
     "acquisition": "game-files-needed",
     "deployment": null
   },
