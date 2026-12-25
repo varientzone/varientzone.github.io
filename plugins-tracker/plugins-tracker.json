@@ -3669,6 +3669,31 @@
       ],
       "classificationStatus": "Source checked",
       "addedAt": "2026-12-19"
+    },
+    {
+      "id": "p166",
+      "batch": 4,
+      "developer": "Drei Music",
+      "name": "Harmony Blueprint",
+      "listedPrice": 40,
+      "targetPrice": 40,
+      "priority": "High",
+      "category": "Utility / Composition",
+      "purchaseUrl": "https://www.dreimusic.com/harmony-blueprint",
+      "notes": "One-time purchase at $39.95 with lifetime updates. Supports FL Studio via VST3.",
+      "includes": [],
+      "description": "Snaps live MIDI notes to each changing chord so you can improvise by ear. Choose a progression by mood or import your own chords, then drag the performance into your DAW as MIDI.",
+      "subcategory": "MIDI Harmonization",
+      "tags": [
+        "MIDI",
+        "Chord Progressions",
+        "Music Theory",
+        "Improvisation",
+        "Melody",
+        "VST3"
+      ],
+      "classificationStatus": "Source checked",
+      "addedAt": "2026-12-24"
     }
   ],
   "classificationPolicy": "Broad category, one primary functional subcategory, multiple searchable tags. Provisional classifications are not all official-source verified."
