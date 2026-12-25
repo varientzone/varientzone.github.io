@@ -3694,6 +3694,31 @@
       ],
       "classificationStatus": "Source checked",
       "addedAt": "2026-12-24"
+    },
+    {
+      "id": "p167",
+      "batch": 4,
+      "developer": "Lunacy Audio × Virtual Riot",
+      "name": "Superslicer",
+      "listedPrice": 99,
+      "targetPrice": 49,
+      "priority": "High",
+      "category": "Virtual Instrument",
+      "purchaseUrl": "https://lunacy.audio/products/virtual-riot-superslicer/",
+      "notes": "Runs in NOVA (VST3, AU, AAX). Sale price observed at $49.",
+      "includes": [],
+      "description": "Slice up to four loops, play the slices via MIDI or lock favorite hits and reshuffle the rest. Drag the processed audio into your DAW.",
+      "subcategory": "Sample Slicer & Sequencer",
+      "tags": [
+        "Sampler",
+        "Sample Slicing",
+        "Sequencer",
+        "MIDI",
+        "NOVA",
+        "VST3"
+      ],
+      "classificationStatus": "Source checked",
+      "addedAt": "2026-12-24"
     }
   ],
   "classificationPolicy": "Broad category, one primary functional subcategory, multiple searchable tags. Provisional classifications are not all official-source verified."
