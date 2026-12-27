@@ -651,6 +651,19 @@
     "apkSource": "https://github.com/matt-pulsipher/GT3-revisited/releases"
   },
   {
+    "title": "Haunting Ground",
+    "folder": "Recomps",
+    "subfolder": "PS2",
+    "platform": "PS2",
+    "runtime": "Android · OpenHuey",
+    "notes": "Experimental ARM64 port. Select a USA or European PS2 ISO. Optional over-the-shoulder camera, automatic checkpoints and 60 FPS support. Adreno performance and Thor controls unverified.",
+    "acquisition": "game-files-needed",
+    "deployment": null,
+    "workflow": "apk",
+    "apkSource": "https://github.com/aerozouw/Haunting-Ground-Native/releases/latest",
+    "projectUrl": "https://github.com/aerozouw/Haunting-Ground-Native"
+  },
+  {
     "title": "Jimmy Neutron: Attack of the Twonkies",
     "folder": "Recomps",
     "subfolder": "PS2",
