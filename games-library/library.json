@@ -1270,6 +1270,15 @@
     "storeUrl": "https://store.steampowered.com/app/1368030"
   },
   {
+    "title": "No One Lives Forever 2: A Spy in H.A.R.M.'s Way",
+    "folder": "Windows",
+    "platform": "Windows",
+    "runtime": "DroidDeck Windows",
+    "acquisition": "game-files-needed",
+    "deployment": null,
+    "notes": "NOLF2 Modern · Nightly (XInput) · Game Files: https://archive.org/download/NoOneLivesForever2ASpyInHARMsWayUSA · Patch: https://github.com/nolffan/nolf2src/releases"
+  },
+  {
     "title": "NotITG",
     "folder": "Windows",
     "platform": "Windows",
