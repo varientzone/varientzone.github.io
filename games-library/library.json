@@ -1616,7 +1616,8 @@
     "folder": "Adventures",
     "platform": "PC",
     "runtime": "ScummVM",
-    "acquisition": "wishlist",
+    "acquisition": "acquired",
+    "notes": "Free on Steam.",
     "deployment": null,
     "store": "Steam",
     "storeUrl": "https://store.steampowered.com/app/1603980"
