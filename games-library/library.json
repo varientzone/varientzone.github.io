@@ -579,7 +579,7 @@
     "platform": "PC",
     "runtime": "Android · Ori BF Android",
     "notes": "https://recompa.app/port/ori-bf-android/ · Steam · Definitive Edition. Install on Beelink SER5. Copy the entire Ori DE folder containing oriDE_Data to Game Vault. Transfer via LocalSend to Thor and select Ori DE in the APK for on-device conversion.",
-    "acquisition": "wishlist",
+    "acquisition": "acquired",
     "deployment": null,
     "workflow": "apk",
     "apkSource": "https://github.com/Deez-coder/ori-blind-forest-android-port/releases",
@@ -1375,8 +1375,8 @@
     "folder": "Linux",
     "platform": "Linux",
     "runtime": "DroidDeck Linux",
-    "notes": "GOG · https://www.gog.com/en/game/the_coma_2_vicious_sisters · Fallback: DroidDeck Windows · Wishlisted on GOG",
-    "acquisition": "wishlist",
+    "notes": "GOG · https://www.gog.com/en/game/the_coma_2_vicious_sisters · Fallback: DroidDeck Windows",
+    "acquisition": "acquired",
     "deployment": null,
     "store": "GOG",
     "storeUrl": "https://www.gog.com/en/game/the_coma_2_vicious_sisters"
@@ -1674,10 +1674,10 @@
     "folder": "Adventures",
     "platform": "PC",
     "runtime": "ScummVM",
-    "acquisition": "wishlist",
+    "acquisition": "acquired",
     "deployment": null,
-    "store": "Google Play",
-    "storeUrl": "https://play.google.com/store/apps/details?id=com.rawfury.woam"
+    "store": "GOG",
+    "storeUrl": "https://www.gog.com/en/game/whispers_of_a_machine"
   },
   {
     "title": "Goodbye Eternity",
@@ -1701,7 +1701,9 @@
     "platform": "Linux",
     "runtime": "DroidDeck Linux",
     "acquisition": "acquired",
-    "deployment": null
+    "deployment": null,
+    "store": "GOG",
+    "storeUrl": "https://www.gog.com/en/game/the_mildew_children"
   },
   {
     "title": "The Roottrees Are Dead",
