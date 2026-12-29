@@ -288,7 +288,7 @@
     "subfolder": "PS2",
     "platform": "PlayStation 2",
     "runtime": "ARMSX2",
-    "notes": "Black Box PS2 version. Recomp fallback: https://github.com/ZloiKILLER/nfshp2-port-win",
+    "notes": "Black Box PS2 version. PCSX2 patch (USA SLUS-20362, CRC 1D2818AF): https://github.com/PCSX2/pcsx2_patches/blob/main/patches/SLUS-20362_1D2818AF.pnach · Enable 60 FPS, 16:9 widescreen and HUD correction. Set EE Overclock to 130% for 60 FPS (higher values may cause hangs). Test on ARMSX2 with frame generation off first. Thor compatibility unverified. Recomp fallback: https://github.com/ZloiKILLER/nfshp2-port-win",
     "acquisition": "acquired",
     "deployment": null
   },
