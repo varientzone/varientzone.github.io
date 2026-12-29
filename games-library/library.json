@@ -272,6 +272,26 @@
     "deployment": null
   },
   {
+    "title": "Metal Gear Solid 2: Substance",
+    "folder": "Consoles",
+    "subfolder": "PS2",
+    "platform": "PlayStation 2",
+    "runtime": "ARMSX2",
+    "acquisition": "game-files-needed",
+    "deployment": null,
+    "notes": "USA · SLUS-20554 · CRC C539049D · Dual-screen radar. Target 60 FPS with 2× FG for 120 Hz. Thor untested."
+  },
+  {
+    "title": "Metal Gear Solid 3: Subsistence",
+    "folder": "Consoles",
+    "subfolder": "PS2",
+    "platform": "PlayStation 2",
+    "runtime": "ARMSX2",
+    "acquisition": "game-files-needed",
+    "deployment": null,
+    "notes": "USA Disc 1 · SLUS-21359 · CRC 053D2239 · Dual-screen. Test 60 FPS patch with FG off first (EE 130% if needed), then try 2× FG. Fallback: 30 FPS with optional 4× FG. Thor untested. https://github.com/PCSX2/pcsx2_patches/blob/main/patches/SLUS-21359_053D2239.pnach"
+  },
+  {
     "title": "Mortal Kombat: Armageddon",
     "folder": "Consoles",
     "subfolder": "PS2",
@@ -353,15 +373,6 @@
   },
   {
     "title": "Dead or Alive 5 Plus",
-    "folder": "Consoles",
-    "subfolder": "PS Vita",
-    "platform": "PlayStation Vita",
-    "runtime": "Vita3K+",
-    "acquisition": "game-files-needed",
-    "deployment": null
-  },
-  {
-    "title": "Metal Gear Solid HD Collection",
     "folder": "Consoles",
     "subfolder": "PS Vita",
     "platform": "PlayStation Vita",
