@@ -262,6 +262,16 @@
     "pendingTransferFrom": "S8 Ultra"
   },
   {
+    "title": "Jimmy Neutron: Attack of the Twonkies",
+    "folder": "Consoles",
+    "subfolder": "PS2",
+    "platform": "PlayStation 2",
+    "runtime": "ARMSX2",
+    "notes": "Recomp fallback: https://github.com/ionixRevenge/Jimmy-Neutron-Attack-Of-The-Twonkis-",
+    "acquisition": "acquired",
+    "deployment": null
+  },
+  {
     "title": "Mortal Kombat: Armageddon",
     "folder": "Consoles",
     "subfolder": "PS2",
@@ -271,6 +281,16 @@
     "acquisition": "acquired",
     "deployment": null,
     "pendingTransferFrom": "S8 Ultra"
+  },
+  {
+    "title": "Need for Speed: Hot Pursuit 2",
+    "folder": "Consoles",
+    "subfolder": "PS2",
+    "platform": "PlayStation 2",
+    "runtime": "ARMSX2",
+    "notes": "Black Box PS2 version. Recomp fallback: https://github.com/ZloiKILLER/nfshp2-port-win",
+    "acquisition": "acquired",
+    "deployment": null
   },
   {
     "title": "Rule of Rose",
@@ -290,6 +310,16 @@
     "runtime": "ARMSX2",
     "notes": "USA · SLUS-20099 · BIN/CUE. Check for a bundled widescreen patch before enabling 16:9. Download: https://is.gd/themeparkrc",
     "acquisition": "game-files-needed",
+    "deployment": null
+  },
+  {
+    "title": "Valkyrie Profile 2: Silmeria",
+    "folder": "Consoles",
+    "subfolder": "PS2",
+    "platform": "PlayStation 2",
+    "runtime": "ARMSX2",
+    "notes": "USA ISO SLUS-21452. Dedicated second-screen panel. Recomp fallback: https://github.com/TheBozos/VP2S_Recomp",
+    "acquisition": "acquired",
     "deployment": null
   },
   {
@@ -664,18 +694,6 @@
     "projectUrl": "https://github.com/aerozouw/Haunting-Ground-Native"
   },
   {
-    "title": "Jimmy Neutron: Attack of the Twonkies",
-    "folder": "Recomps",
-    "subfolder": "PS2",
-    "platform": "PS2",
-    "runtime": "DroidDeck Windows · ionixRevenge",
-    "notes": "Windows build required · Run Setup.cmd on Beelink SER5 Windows 11 and choose Copy for the ISO. Test before LocalSend transfer. Thor untested.",
-    "acquisition": "acquired",
-    "deployment": null,
-    "projectUrl": "https://github.com/ionixRevenge/Jimmy-Neutron-Attack-Of-The-Twonkis-",
-    "workflow": "windows-build"
-  },
-  {
     "title": "Midnight Club II",
     "folder": "Recomps",
     "subfolder": "PS2",
@@ -686,30 +704,6 @@
     "deployment": null,
     "projectUrl": "https://github.com/jcoker85/MC2Recomp",
     "workflow": "windows-prebuilt"
-  },
-  {
-    "title": "Need for Speed: Hot Pursuit 2",
-    "folder": "Recomps",
-    "subfolder": "PS2",
-    "platform": "PS2",
-    "runtime": "DroidDeck Windows · ZloiKILLER",
-    "notes": "Black Box version. Start a new game. Windows prebuilt · Open speed.exe and select the PS2 ISO.",
-    "acquisition": "acquired",
-    "deployment": null,
-    "projectUrl": "https://github.com/ZloiKILLER/nfshp2-port-win",
-    "workflow": "windows-prebuilt"
-  },
-  {
-    "title": "Valkyrie Profile 2: Silmeria",
-    "folder": "Recomps",
-    "subfolder": "PS2",
-    "platform": "PS2",
-    "runtime": "DroidDeck Windows · VP2S_Recomp",
-    "notes": "Windows build required · Run Build VP2S.cmd on Beelink SER5 Windows 11 with USA ISO SLUS-21452. Test before LocalSend transfer. Thor untested. ARMSX2 fallback.",
-    "acquisition": "acquired",
-    "deployment": null,
-    "projectUrl": "https://github.com/TheBozos/VP2S_Recomp",
-    "workflow": "windows-build"
   },
   {
     "title": "Drakengard 3",
