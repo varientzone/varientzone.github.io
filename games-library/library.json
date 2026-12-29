@@ -313,6 +313,26 @@
     "deployment": null
   },
   {
+    "title": "Fatal Frame III: The Tormented",
+    "folder": "Consoles",
+    "subfolder": "PS2",
+    "platform": "PlayStation 2",
+    "runtime": "ARMSX2",
+    "notes": "USA · SLUS-21244 · Optional PCSX2 HD Remaster texture pack. Test the base game first. ARMSX2 compatibility unverified. Pack and setup guide: https://gbatemp.net/threads/fatal-frame-3-the-tormented-hd-remaster.669533/",
+    "acquisition": "game-files-needed",
+    "deployment": null
+  },
+  {
+    "title": "Gran Turismo 4",
+    "folder": "Consoles",
+    "subfolder": "PS2",
+    "platform": "PlayStation 2",
+    "runtime": "ARMSX2",
+    "notes": "",
+    "acquisition": "game-files-needed",
+    "deployment": null
+  },
+  {
     "title": "Rule of Rose",
     "folder": "Consoles",
     "subfolder": "PS2",
