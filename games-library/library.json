@@ -90,14 +90,14 @@
     "notes": ".sfc ready"
   },
   {
-    "title": "Mortal Kombat II – Super Edition",
+    "title": "Mortal Kombat II – Supreme Edition v1.3",
     "folder": "Consoles",
     "subfolder": "SNES",
     "platform": "Super Nintendo",
     "runtime": "RetroArch · Snes9x",
-    "acquisition": "acquired",
+    "acquisition": "game-files-needed",
     "deployment": null,
-    "notes": ".sfc ready"
+    "notes": "Patch: https://romhackplaza.org/romhacks/mortal-kombat-ii-supreme-edition-v13-super-nintendo-romhack"
   },
   {
     "title": "Ranma ½ – Super Battle",
